@@ -96,3 +96,19 @@ Usa siempre las variables; no escribas colores sueltos.
   - La versión de caché se subió si cambió CSS o JS.
 - Mensajes de commit en español, cortos y en imperativo: `Agrega sección de casos al portafolio`.
 - Para ver el sitio localmente: `python -m http.server 8000` en la raíz y abrir `http://localhost:8000`.
+
+## 7. Skills y plugins del proyecto
+
+Skills propias en `.claude/skills/` (se invocan con `/nombre` o Claude las usa solo cuando aplica):
+
+| Skill | Para qué |
+|---|---|
+| `/nueva-seccion` | Crear o rediseñar secciones con el sistema Bento y modo oscuro |
+| `/landing-page` | Crear una landing nueva con estructura de conversión y SEO/OG |
+| `/revisar-sitio` | QA antes de publicar: rutas, caché, consola, responsive, SEO, accesibilidad |
+| `/optimizar-imagenes` | Renombrar, comprimir y pasar a WebP las imágenes |
+| `/publicar` | Rama → commit → push → pull request (solo la invoca Raúl) |
+
+Plugins habilitados en `.claude/settings.json` (marketplace `claude-plugins-official`):
+- `frontend-design`: criterio de diseño para interfaces distintivas (siempre subordinado a este sistema de diseño).
+- `playwright`: abrir el sitio en un navegador, tomar capturas y leer la consola durante `/revisar-sitio`.
