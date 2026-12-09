@@ -1642,4 +1642,28 @@ body.dark-mode .mk-tab-btn.activo { background-color: #ffffff; color: #000000; }
 body.dark-mode .mk-ph-izq h2, body.dark-mode .mk-summary-title, body.dark-mode .mk-stat-value { color: #ffffff; }
 body.dark-mode .mk-sync-status { background-color: rgba(255, 255, 255, 0.05); color: #ffffff; border-color: rgba(255, 255, 255, 0.1); }
 body.dark-mode .mk-stat-card { background-color: #121212; border: 1px solid rgba(255, 255, 255, 0.05); }
-body.dark-mode .mk-stat-label { color: rgba(255, 255, 255, 0.7); }  
+body.dark-mode .mk-stat-label { color: rgba(255, 255, 255, 0.7); }
+
+/* ==========================================================================
+   PORTAFOLIO: INTRODUCCIÓN
+   ========================================================================== */
+.portafolio-intro {
+    text-align: center;
+    padding-top: 10rem;
+}
+
+.portafolio-titulo {
+    color: var(--primario);
+    font-size: 4.8rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin: 0 0 2rem;
+}
+
+.portafolio-texto {
+    color: var(--gris);
+    font-size: 1.8rem;
+    max-width: 60rem;
+    margin: 0 auto;
+    line-height: 1.6;
+}
