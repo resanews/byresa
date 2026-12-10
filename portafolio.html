@@ -11,9 +11,8 @@
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Text&display=swap" rel="stylesheet">
-    <link rel="preload" href="css/style.css" as="style">
-    <link rel="stylesheet" href="css/style.css?v=9.1">
+    <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@300..700&family=Gloock&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=10.0">
     <link rel="icon" href="images/favicon.png?v=3" type="image/png">
 
     <!-- Meta etiquetas para Previsualización (Open Graph / WhatsApp / Redes Sociales) -->
@@ -24,91 +23,133 @@
     <meta property="og:image" content="https://resanews.github.io/byresa/images/hero.jpg">
 </head>
 
-<body>
-    <!-- Encabezado Fijo y Simétrico (Consistencia Global) -->
-    <header class="barra-superior">
-        <div class="nav-container contenedor">
-            <a href="index.html#inicio" class="titulo" style="text-decoration: none;">
-                <span>by</span>Resa.
-            </a>
-            <nav class="navprincipal">
-                <a href="index.html#sobre-mi">Sobre Mi</a>
-                <a href="index.html#servicios">Servicios</a>
-                <a href="portafolio.html">Portafolio</a>
-                <a href="mediakit.html">Media Kit</a>
-                <a href="index.html#contacto">Contacto</a>
-            </nav>
-        </div>
-    </header>
+<body class="v2">
+<nav class="nav" aria-label="Principal">
+  <a href="index.html#inicio" class="nav__logo" aria-label="byResa. inicio"><small>by</small>Resa.</a>
+  <div class="nav__links">
+    <a href="index.html#trabajo">Trabajo</a><a href="index.html#servicios">Servicios</a><a href="index.html#sobre-mi">Sobre mí</a><a href="portafolio.html" aria-current="page">Portafolio</a><a href="mediakit.html">Media kit</a>
+  </div>
+  <button class="nav__tema" id="btn-dark-mode" type="button" aria-label="Alternar modo oscuro">
+    <svg class="icono-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    <svg class="icono-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></svg>
+  </button>
+  <a href="index.html#contacto" class="nav__btn">Hablemos</a>
+</nav>
 
-    <!-- Contenido con Animación de Entrada Fluida -->
-    <div class="transicion-pagina">
-        <section class="hero-apple seccion-separada">
-            <div class="contenedor portafolio-intro">
-                <h1 class="portafolio-titulo">Portafolio</h1>
-                <p class="portafolio-texto">
-                    Próximamente. Estamos curando una selección de proyectos estratégicos, identidades de marca y campañas de contenido digital de alto impacto.
-                </p>
-            </div>
-        </section>
-    </div> <!-- Cierre de class="transicion-pagina" -->
+<main>
+<section class="pf-hero">
+  <div class="contenedor">
+    <div class="pf-hero__meta">
+      <span class="eyebrow">Portafolio · Archivo 2026</span>
+      <span class="pf-hero__dato"><b>04</b> líneas de trabajo</span>
+      <span class="pf-hero__dato"><b>00</b> casos publicados</span>
+    </div>
+    <h1 class="pf-hero__titulo hero__titulo"><span class="linea"><span>Trabajo en</span></span><span class="linea"><span><span class="serif acento">curaduría</span>.</span></span></h1>
+    <div class="pf-hero__pie">
+      <p class="hero__sub">Estamos curando una selección de proyectos estratégicos, identidades de marca y campañas de contenido digital de alto impacto. Cada caso se publicará completo: del diagnóstico al resultado.</p>
+      <a href="#indice" class="pf-hero__bajar" aria-label="Ir al índice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+    </div>
+  </div>
+</section>
 
-    <!-- Bloque de Enlaces y Redes (Consistencia de marca) -->
-    <section id="contenido" class="redes-apple seccion-separada">
-        <div class="contenedor grid-redes-apple">
-            <a href="https://www.youtube.com/@byresa" target="_blank" rel="noopener noreferrer" class="enlace-red-apple">
-                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"></path>
-                    <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"></polygon>
-                </svg>
-                <span>byresa.</span>
-            </a>
+<section class="seccion pf-indice-sec" id="indice" aria-labelledby="t-indice">
+  <div class="contenedor">
+    <div class="seccion__cabecera revelar">
+      <div><span class="eyebrow">Índice</span><h2 class="seccion__titulo" id="t-indice">Cuatro líneas de <span class="serif acento">trabajo</span>.</h2></div>
+      <p class="seccion__texto">Así se organizará el archivo. Cada línea reunirá sus casos cuando estén listos.</p>
+    </div>
+    <ol class="pf-indice">
+      <li class="pf-fila revelar" data-img="images/hero.jpg">
+        <span class="pf-fila__num">01</span>
+        <h3 class="pf-fila__titulo">Identidad de marca</h3>
+        <span class="pf-fila__desc">Logotipos · sistemas visuales · campañas</span>
+        <span class="pf-fila__estado">En curaduría</span>
+      </li>
+      <li class="pf-fila revelar" data-img="images/webfondo.jpg">
+        <span class="pf-fila__num">02</span>
+        <h3 class="pf-fila__titulo">Diagnóstico 360°</h3>
+        <span class="pf-fila__desc">Procesos de venta · presencia online · planes mensuales</span>
+        <span class="pf-fila__estado">En curaduría</span>
+      </li>
+      <li class="pf-fila revelar" data-img="images/raul-perfil.jpg">
+        <span class="pf-fila__num">03</span>
+        <h3 class="pf-fila__titulo">Producción audiovisual</h3>
+        <span class="pf-fila__desc">Foto · video · layouts dinámicos</span>
+        <span class="pf-fila__estado">En curaduría</span>
+      </li>
+      <li class="pf-fila revelar">
+        <span class="pf-fila__num">04</span>
+        <h3 class="pf-fila__titulo">Diseño de empaque</h3>
+        <span class="pf-fila__desc">Maquetas comerciales · logística · producto</span>
+        <span class="pf-fila__estado">En curaduría</span>
+      </li>
+    </ol>
+  </div>
+  <div class="pf-vista" aria-hidden="true"><img src="images/hero.jpg" alt=""></div>
+</section>
 
-            <a href="https://www.instagram.com/rauledsalgado/" target="_blank" rel="noopener noreferrer" class="enlace-red-apple">
-                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                </svg>
-                <span>@rauledsalgado</span>
-            </a>
+<div class="pf-cinta" aria-hidden="true"><div class="pf-cinta__pista"><span>Próximamente</span><i>✦</i><span class="serif">en curaduría</span><i>✦</i><span>Próximamente</span><i>✦</i><span class="serif">en curaduría</span><i>✦</i><span>Próximamente</span><i>✦</i><span class="serif">en curaduría</span><i>✦</i><span>Próximamente</span><i>✦</i><span class="serif">en curaduría</span><i>✦</i><span>Próximamente</span><i>✦</i><span class="serif">en curaduría</span><i>✦</i><span>Próximamente</span><i>✦</i><span class="serif">en curaduría</span><i>✦</i></div></div>
 
-            <a href="mailto:rauleduardosalgadoalvarez@gmail.com" class="enlace-red-apple">
-                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                    <polyline points="22,6 12,13 2,6"></polyline>
-                </svg>
-                <span>Correo</span>
-            </a>
-        </div>
-    </section>
+<section class="seccion" aria-labelledby="t-anatomia">
+  <div class="contenedor">
+    <div class="seccion__cabecera revelar">
+      <div><span class="eyebrow">Anatomía de un caso</span><h2 class="seccion__titulo" id="t-anatomia">Del reto al <span class="serif acento">resultado</span>.</h2></div>
+      <p class="seccion__texto">Cada proyecto del portafolio se contará en cuatro partes, con la misma lógica del Diagnóstico 360°.</p>
+    </div>
+    <div class="pf-pasos">
+      <article class="pf-paso revelar">
+        <span class="pf-paso__num serif">01</span>
+        <h3>Reto</h3>
+        <p>El punto de partida: qué necesitaba la marca y por qué.</p>
+      </article>
+      <article class="pf-paso revelar" data-retraso="1">
+        <span class="pf-paso__num serif">02</span>
+        <h3>Diagnóstico</h3>
+        <p>Lectura 360° del negocio: comercial, logística, administrativa y digital.</p>
+      </article>
+      <article class="pf-paso revelar" data-retraso="2">
+        <span class="pf-paso__num serif">03</span>
+        <h3>Ejecución</h3>
+        <p>Identidad, empaque, contenido y producción: lo que se diseñó y se hizo.</p>
+      </article>
+      <article class="pf-paso revelar" data-retraso="3">
+        <span class="pf-paso__num serif">04</span>
+        <h3>Resultado</h3>
+        <p>Lo que cambió, medido con datos reales y aprobados por el cliente.</p>
+      </article>
+    </div>
+  </div>
+</section>
 
-    <!-- Pie de página unificado -->
-    <footer class="footer-apple contenedor">
-        <p>Todos los derechos reservados. Raúl Salgado.</p>
-    </footer>
+<section class="seccion" style="padding-top:0" aria-labelledby="t-pf-cta">
+  <div class="contenedor">
+    <div class="cta cta--simple revelar">
+      <div>
+        <span class="eyebrow">Mientras tanto</span>
+        <h2 id="t-pf-cta">¿Tu marca podría ser <span class="serif acento">el primer caso</span>?</h2>
+        <p>Cuéntame sobre las necesidades de tu marca o negocio y analicemos juntos tu estrategia comercial y digital.</p>
+      </div>
+      <div class="cta__acciones"><a href="index.html#contacto" class="btn btn--solido">Agendemos una plática <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a href="mediakit.html" class="btn">Ver media kit</a></div>
+    </div>
+  </div>
+</section>
+</main>
 
-    <!-- Botón Flotante de Modo Oscuro -->
-    <button id="btn-dark-mode" class="btn-dark-mode" type="button" aria-label="Alternar modo oscuro">
-        <!-- Icono Luna (Modo Claro) -->
-        <svg id="svg-luna" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: block;">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-        </svg>
-        <!-- Icono Sol (Modo Oscuro) -->
-        <svg id="svg-sol" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
-            <circle cx="12" cy="12" r="5"></circle>
-            <line x1="12" y1="1" x2="12" y2="3"></line>
-            <line x1="12" y1="21" x2="12" y2="23"></line>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-            <line x1="1" y1="12" x2="3" y2="12"></line>
-            <line x1="21" y1="12" x2="23" y2="12"></line>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-        </svg>
-    </button>
+<footer class="footer">
+  <div class="contenedor">
+    <div class="footer__redes">
+      <a class="red" href="https://www.instagram.com/rauledsalgado/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.03.084c-1.277.06-2.149.264-2.91.563a5.9 5.9 0 0 0-2.124 1.388a5.9 5.9 0 0 0-1.38 2.127C.321 4.926.12 5.8.064 7.076s-.069 1.688-.063 4.947s.021 3.667.083 4.947c.061 1.277.264 2.149.563 2.911c.308.789.72 1.457 1.388 2.123a5.9 5.9 0 0 0 2.129 1.38c.763.295 1.636.496 2.913.552c1.278.056 1.689.069 4.947.063s3.668-.021 4.947-.082c1.28-.06 2.147-.265 2.91-.563a5.9 5.9 0 0 0 2.123-1.388a5.9 5.9 0 0 0 1.38-2.129c.295-.763.496-1.636.551-2.912c.056-1.28.07-1.69.063-4.948c-.006-3.258-.02-3.667-.081-4.947c-.06-1.28-.264-2.148-.564-2.911a5.9 5.9 0 0 0-1.387-2.123a5.9 5.9 0 0 0-2.128-1.38c-.764-.294-1.636-.496-2.914-.55C15.647.009 15.236-.006 11.977 0S8.31.021 7.03.084m.14 21.693c-1.17-.05-1.805-.245-2.228-.408a3.7 3.7 0 0 1-1.382-.895a3.7 3.7 0 0 1-.9-1.378c-.165-.423-.363-1.058-.417-2.228c-.06-1.264-.072-1.644-.08-4.848c-.006-3.204.006-3.583.061-4.848c.05-1.169.246-1.805.408-2.228c.216-.561.477-.96.895-1.382a3.7 3.7 0 0 1 1.379-.9c.423-.165 1.057-.361 2.227-.417c1.265-.06 1.644-.072 4.848-.08c3.203-.006 3.583.006 4.85.062c1.168.05 1.804.244 2.227.408c.56.216.96.475 1.382.895s.681.817.9 1.378c.165.422.362 1.056.417 2.227c.06 1.265.074 1.645.08 4.848c.005 3.203-.006 3.583-.061 4.848c-.051 1.17-.245 1.805-.408 2.23c-.216.56-.477.96-.896 1.38a3.7 3.7 0 0 1-1.378.9c-.422.165-1.058.362-2.226.418c-1.266.06-1.645.072-4.85.079s-3.582-.006-4.848-.06m9.783-16.192a1.44 1.44 0 1 0 1.437-1.442a1.44 1.44 0 0 0-1.437 1.442M5.839 12.012a6.161 6.161 0 1 0 12.323-.024a6.162 6.162 0 0 0-12.323.024M8 12.008A4 4 0 1 1 12.008 16A4 4 0 0 1 8 12.008"/></svg>Instagram</a>
+      <a class="red" href="https://www.tiktok.com/@rauledsalgado" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02c.08 1.53.63 3.09 1.75 4.17c1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97c-.57-.26-1.1-.59-1.62-.93c-.01 2.92.01 5.84-.02 8.75c-.08 1.4-.54 2.79-1.35 3.94c-1.31 1.92-3.58 3.17-5.91 3.21c-1.43.08-2.86-.31-4.08-1.03c-2.02-1.19-3.44-3.37-3.65-5.71c-.02-.5-.03-1-.01-1.49c.18-1.9 1.12-3.72 2.58-4.96c1.66-1.44 3.98-2.13 6.15-1.72c.02 1.48-.04 2.96-.04 4.44c-.99-.32-2.15-.23-3.02.37c-.63.41-1.11 1.04-1.36 1.75c-.21.51-.15 1.07-.14 1.61c.24 1.64 1.82 3.02 3.5 2.87c1.12-.01 2.19-.66 2.77-1.61c.19-.33.4-.67.41-1.06c.1-1.79.06-3.57.07-5.36c.01-4.03-.01-8.05.02-12.07"/></svg>TikTok</a>
+      <a class="red" href="https://x.com/RESAMOKAS" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.234 10.162L22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299l-.929-1.329L3.076 1.56h3.182l5.965 8.532l.929 1.329l7.754 11.09h-3.182z"/></svg>X</a>
+      <a class="red" href="https://www.youtube.com/@RESAMOKAS" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.498 6.186a3.02 3.02 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.02 3.02 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.02 3.02 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.02 3.02 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814M9.545 15.568V8.432L15.818 12z"/></svg>YouTube</a>
+      <a class="red" href="https://www.youtube.com/@byresa" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.498 6.186a3.02 3.02 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.02 3.02 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.02 3.02 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.02 3.02 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814M9.545 15.568V8.432L15.818 12z"/></svg>byresa.</a>
+      <a class="red" href="https://www.twitch.tv/resamokas" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg>Twitch</a>
+    </div>
+    <p class="footer__marca" aria-hidden="true"><small>by</small>Resa.</p>
+    <div class="footer__base"><span>Todos los derechos reservados. Raúl Salgado.</span><span id="reloj-pie">Guadalajara, Jalisco</span></div>
+  </div>
+</footer>
 
-    <!-- JavaScript Principal -->
-    <script src="js/main.js?v=9.1"></script>
+<script src="js/main.js?v=10.0"></script>
 </body>
 </html>

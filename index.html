@@ -1,18 +1,17 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>byResa.</title>
     <meta name="description" content="byResa.: marketing estratégico, diagnósticos 360° y producción audiovisual por Raúl Salgado en Guadalajara, Jalisco.">
-    
+
     <!-- Hojas de estilo y Fuentes -->
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Text&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=9.1">
+    <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@300..700&family=Gloock&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=10.0">
     <link rel="icon" href="images/favicon.png?v=3" type="image/png">
 
     <!-- Meta etiquetas para Previsualización (Open Graph / WhatsApp / Redes Sociales) -->
@@ -28,446 +27,266 @@
     <meta name="twitter:description" content="Marketing estratégico, diagnósticos 360° y producción de contenido digital por Raúl Salgado.">
     <meta name="twitter:image" content="https://resanews.github.io/byresa/images/hero.jpg">
 </head>
+<body class="v2">
+<div class="preloader" aria-hidden="true">
+  <div class="preloader__marca"><span><small>by</small>Resa</span><span>.</span></div>
+  <div class="preloader__conteo">000</div>
+</div>
 
-<body>
-    <!-- Pantalla de Carga Premium (Preloader) -->
-    <div id="pantalla-carga">
-        <div class="contenido-carga">
-            <h1 class="logo-carga"><span>by</span>Resa.</h1>
-            <p class="subtitulo-carga">marketer & content creator</p>
-            <div class="linea-progreso"></div>
-        </div>
+
+<nav class="nav" aria-label="Principal">
+  <a href="#inicio" class="nav__logo" aria-label="byResa. inicio"><small>by</small>Resa.</a>
+  <div class="nav__links">
+    <a href="#trabajo">Trabajo</a><a href="#servicios">Servicios</a><a href="#sobre-mi">Sobre mí</a><a href="portafolio.html">Portafolio</a><a href="mediakit.html">Media kit</a>
+  </div>
+  <button class="nav__tema" id="btn-dark-mode" type="button" aria-label="Alternar modo oscuro">
+    <svg class="icono-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    <svg class="icono-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></svg>
+  </button>
+  <a href="#contacto" class="nav__btn">Hablemos</a>
+</nav>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" id="inicio">
+  <div class="contenedor">
+    <span class="eyebrow">Marketing · Estrategia · Producción audiovisual</span>
+    <h1 class="hero__titulo">
+      <span class="linea"><span>Estrategia que se ve,</span></span>
+      <span class="linea"><span><span class="serif">contenido</span> que vende.</span></span>
+    </h1>
+    <p class="hero__sub">Diagnóstico 360° de tu negocio y producción creativa en un mismo plan: lo que comunicas en redes, alineado con lo que tus clientes viven en el punto de venta.</p>
+    <div class="hero__ctas">
+      <a href="#contacto" class="btn btn--solido">Agendemos una plática <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <a href="#trabajo" class="btn">Ver trabajo</a>
     </div>
+  </div>
 
-    <!-- Encabezado Fijo Estilo Apple (Línea Fina y Translúcida) -->
-    <header class="barra-superior">
-        <div class="nav-container contenedor">
-            <a href="#inicio" class="titulo" style="text-decoration: none;">
-                <span>by</span>Resa.
-            </a>
-            <nav class="navprincipal">
-                <a href="#sobre-mi">Sobre Mi</a>
-                <a href="#servicios">Servicios</a>
-                <a href="portafolio.html">Portafolio</a>
-                <a href="mediakit.html">Media Kit</a>
-                <a href="#contacto">Contacto</a>
-            </nav>
+  <div class="escena" id="escena" aria-hidden="true">
+    <div class="pila" id="pila">
+      <div class="pila__carta"><img src="images/hero.jpg" alt=""></div>
+      <div class="pila__carta"><picture><source srcset="images/webfondo.webp" type="image/webp"><img src="images/webfondo.jpg" alt=""></picture></div>
+      <div class="pila__carta">
+        <picture><source srcset="images/raul-perfil.webp" type="image/webp"><img src="images/raul-perfil.jpg" alt=""></picture>
+        <div class="pila__etiqueta"><strong>Raúl Salgado</strong>Mercadólogo y Creador De Contenido</div>
+      </div>
+    </div>
+    <div class="chip chip--a" data-profundidad="30"><div style="display:flex;align-items:center;gap:1rem"><span class="chip__icono">🔍</span><p style="margin:0"><strong>Diagnóstico 360°</strong><span>Control de procesos</span></p><span class="chip__estado">OK</span></div></div>
+    <div class="chip chip--b" data-profundidad="-24"><div style="display:flex;align-items:center;gap:1rem"><span class="chip__icono">📈</span><p style="margin:0"><strong>Planeación mensual</strong><span>Objetivos medibles</span></p><span class="chip__estado">EN CURSO</span></div></div>
+    <div class="chip chip--c" data-profundidad="-36"><div style="display:flex;align-items:center;gap:1rem"><span class="chip__icono">📦</span><p style="margin:0"><strong>Identidad &amp; empaque</strong><span>Logotipos y sistemas</span></p></div></div>
+    <div class="chip chip--d" data-profundidad="22"><div style="display:flex;align-items:center;gap:1rem"><span class="chip__icono">📸</span><p style="margin:0"><strong>Producción audiovisual</strong><span>Foto y video</span></p><span class="chip__estado">OPTIMIZADA</span></div></div>
+  </div>
+  <div class="hero__scroll" aria-hidden="true">Desliza<i></i></div>
+</section>
+
+<!-- ================= HERRAMIENTAS ================= -->
+<section class="herramientas" aria-labelledby="t-herr">
+  <p class="herramientas__titulo" id="t-herr">Herramientas con las que trabajo</p>
+  <div class="marquesina">
+    <div class="marquesina__pista"><span class="herramienta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10.15 8.42a2.9 2.9 0 0 0-1.18-.2a14 14 0 0 0-1.09.02v3.36l.39.02h.53c.39 0 .78-.06 1.15-.18c.32-.09.6-.28.82-.53c.21-.25.31-.59.31-1.03a1.45 1.45 0 0 0-.93-1.46M19.75.3H4.25A4.25 4.25 0 0 0 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3m-7.09 11.65c-.4.56-.96.98-1.61 1.22c-.68.25-1.43.34-2.25.34l-.5-.01l-.43-.01v3.21a.12.12 0 0 1-.11.14H5.82c-.08 0-.12-.04-.12-.13V6.42c0-.07.03-.11.1-.11l.56-.01l.76-.02l.87-.02l.91-.01c.82 0 1.5.1 2.06.31c.5.17.96.45 1.34.82c.32.32.57.71.73 1.14c.15.42.23.85.23 1.3q0 1.29-.6 2.13m6.82-3.15v1.95c0 .08-.05.11-.16.11a4.35 4.35 0 0 0-1.92.37c-.19.09-.37.21-.51.37v5.1c0 .1-.04.14-.13.14h-1.97a.14.14 0 0 1-.16-.12v-5.58l-.01-.75l-.02-.78c0-.23-.02-.45-.04-.68a.1.1 0 0 1 .07-.11h1.78c.1 0 .18.07.2.16a3 3 0 0 1 .13.92c.3-.35.67-.64 1.08-.86a3.1 3.1 0 0 1 1.52-.39c.07-.01.13.04.14.11z"/></svg>Premiere Pro</span><span class="herramienta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.85 8.42c-.37-.15-.77-.21-1.18-.2c-.26 0-.49 0-.68.01c-.2-.01-.34 0-.41.01v3.36c.14.01.27.02.39.02h.53c.39 0 .78-.06 1.15-.18c.32-.09.6-.28.82-.53c.21-.25.31-.59.31-1.03c.01-.31-.07-.62-.23-.89a1.45 1.45 0 0 0-.7-.57M19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.899c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3m-7.391 11.65c-.399.56-.959.98-1.609 1.22c-.68.25-1.43.34-2.25.34c-.24 0-.4 0-.5-.01s-.24-.01-.43-.01v3.209c.01.07-.04.131-.11.141H5.52c-.08 0-.12-.041-.12-.131V6.42c0-.07.03-.11.1-.11c.17 0 .33 0 .56-.01c.24-.01.49-.01.76-.02s.56-.01.87-.02s.61-.01.91-.01c.82 0 1.5.1 2.06.31c.5.17.96.45 1.34.82c.32.32.57.71.73 1.14c.149.42.229.85.229 1.3q.002 1.29-.6 2.13m7.091 3.89c-.28.4-.671.709-1.12.891c-.49.209-1.09.318-1.811.318c-.459 0-.91-.039-1.359-.129c-.35-.061-.7-.17-1.02-.32c-.07-.039-.121-.109-.111-.189v-1.74c0-.029.011-.07.041-.09c.029-.02.06-.01.09.01c.39.23.8.391 1.24.49c.379.1.779.15 1.18.15c.38 0 .65-.051.83-.141c.16-.07.27-.24.27-.42c0-.141-.08-.27-.24-.4c-.16-.129-.489-.279-.979-.471c-.51-.18-.979-.42-1.42-.719a2.6 2.6 0 0 1-.761-.85a2.16 2.16 0 0 1-.229-1.021c0-.43.12-.84.341-1.21c.25-.4.619-.72 1.049-.92c.469-.239 1.059-.349 1.769-.349c.41 0 .83.03 1.24.09c.3.04.59.12.86.23c.039.01.08.05.1.09c.01.04.02.08.02.12v1.63c0 .04-.02.08-.05.1c-.09.02-.14.02-.18 0c-.3-.16-.62-.27-.96-.34c-.37-.08-.74-.13-1.12-.13c-.2-.01-.41.02-.601.07c-.129.03-.24.1-.31.2c-.05.08-.08.18-.08.27s.04.18.101.26c.09.11.209.2.34.27c.229.12.47.23.709.33c.541.18 1.061.43 1.541.73c.33.209.6.49.789.83c.16.318.24.67.23 1.029c.011.471-.129.94-.389 1.331"/></svg>Photoshop</span><span class="herramienta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10.53 10.73c-.1-.31-.19-.61-.29-.92s-.19-.6-.27-.89c-.08-.28-.15-.54-.22-.78h-.02c-.09.43-.2.86-.34 1.29c-.15.48-.3.98-.46 1.48c-.14.51-.29.98-.44 1.4h2.54c-.06-.211-.14-.46-.23-.721c-.09-.269-.18-.559-.27-.859M19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3M14.7 16.83h-2.091c-.069.01-.139-.04-.159-.11l-.82-2.38H7.91l-.76 2.35c-.02.09-.1.15-.19.141H5.08c-.11 0-.14-.061-.11-.18L8.19 7.38c.03-.1.06-.21.1-.33c.04-.21.06-.43.06-.65c-.01-.05.03-.1.08-.11h2.59c.08 0 .12.03.13.08l3.65 10.3c.03.109 0 .16-.1.16m3.4-.15c0 .11-.039.16-.129.16H16.01c-.1 0-.15-.061-.15-.16v-7.7c0-.1.041-.14.131-.14h1.98c.09 0 .129.05.129.14zm-.209-9.03a1.18 1.18 0 0 1-.911.35c-.33.01-.65-.12-.891-.35a1.3 1.3 0 0 1-.34-.92c-.01-.34.12-.66.359-.89c.242-.23.562-.35.892-.35c.391 0 .689.12.91.35c.22.24.34.56.33.89c.01.34-.11.67-.349.92"/></svg>Illustrator</span><span class="herramienta"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"> <path d="M0 0h24v24H0z" fill="none"/> <path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10s10-4.48 10-10S17.52 2 12 2m-.39 16.5c-2.95 0-4.86-2.21-4.86-5.56c0-4.32 2.99-7.45 6.36-7.45c2.04 0 3.25 1.03 3.25 2.42s-1.04 2.46-1.93 2.46c-.22 0-.33-.11-.33-.29c0-.4.64-1 .64-2.13c0-.95-.58-1.55-1.53-1.55c-2.04 0-4.36 2.41-4.36 6.58c0 2.46 1.22 4.24 3.19 4.24c1.71 0 3.18-1.22 4.03-2.96c.08-.15.15-.22.23-.22c.12 0 .23.1.23.33c0 1.01-1.81 4.12-4.94 4.12Z"/> </svg>Canva</span><span class="herramienta"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"> <path d="M0 0h512v512H0z" fill="none"/> <path fill="currentColor" d="M512 138.4V58.5l-96 50.4v-3c0-31.8-22.8-51-55.8-51H55.8C21 54.9 0 74.1 0 106v80.4L134.4 256L0 326.2v80.4C0 437.8 21 457 55.8 457h304.3c33 0 55.8-19.2 55.8-50.4v-4.2l96 51v-81L288.7 256zM211.3 295.6l165.1 86.5H45.6zM375.2 130l-163.9 85.8L45.6 130z"/> </svg>CapCut</span><span class="herramienta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M0 0v11.408h11.408V0zm12.594 0v11.408H24V0zM0 12.594V24h11.408V12.594zm12.594 0V24H24V12.594z"/></svg>Microsoft 365</span><span class="herramienta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133c-1.147 1.147-2.933 2.4-6.053 2.4c-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0C5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36c2.16-2.16 2.84-5.213 2.84-7.667c0-.76-.053-1.467-.173-2.053z"/></svg>Google Workspace</span><span class="herramienta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m4.714 15.956l4.718-2.648l.079-.23l-.08-.128h-.23l-.79-.048l-2.695-.073l-2.337-.097l-2.265-.122l-.57-.121l-.535-.704l.055-.353l.48-.321l.685.06l1.518.104l2.277.157l1.651.098l2.447.255h.389l.054-.158l-.133-.097l-.103-.098l-2.356-1.596l-2.55-1.688l-1.336-.972l-.722-.491L2 6.223l-.158-1.008l.656-.722l.88.06l.224.061l.893.686l1.906 1.476l2.49 1.833l.364.304l.146-.104l.018-.072l-.164-.274l-1.354-2.446l-1.445-2.49l-.644-1.032l-.17-.619a3 3 0 0 1-.103-.729L6.287.133L6.7 0l.995.134l.42.364l.619 1.415L9.735 4.14l1.555 3.03l.455.898l.243.832l.09.255h.159V9.01l.127-1.706l.237-2.095l.23-2.695l.08-.76l.376-.91l.747-.492l.583.28l.48.685l-.067.444l-.286 1.851l-.558 2.903l-.365 1.942h.213l.243-.242l.983-1.306l1.652-2.064l.728-.82l.85-.904l.547-.431h1.032l.759 1.129l-.34 1.166l-1.063 1.347l-.88 1.142l-1.263 1.7l-.79 1.36l.074.11l.188-.02l2.853-.606l1.542-.28l1.84-.315l.832.388l.09.395l-.327.807l-1.967.486l-2.307.462l-3.436.813l-.043.03l.049.061l1.548.146l.662.036h1.62l3.018.225l.79.522l.473.638l-.08.485l-1.213.62l-1.64-.389l-3.825-.91l-1.31-.329h-.183v.11l1.093 1.068l2.003 1.81l2.508 2.33l.127.578l-.321.455l-.34-.049l-2.204-1.657l-.85-.747l-1.925-1.62h-.127v.17l.443.649l2.343 3.521l.122 1.08l-.17.353l-.607.213l-.668-.122l-1.372-1.924l-1.415-2.168l-1.141-1.943l-.14.08l-.674 7.254l-.316.37l-.728.28l-.607-.461l-.322-.747l.322-1.476l.388-1.924l.316-1.53l.285-1.9l.17-.632l-.012-.042l-.14.018l-1.432 1.967l-2.18 2.945l-1.724 1.845l-.413.164l-.716-.37l.066-.662l.401-.589l2.386-3.036l1.439-1.882l.929-1.086l-.006-.158h-.055L4.138 18.56l-1.13.146l-.485-.456l.06-.746l.231-.243l1.907-1.312Z"/></svg>Claude</span><span class="herramienta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.2 7.8a717 717 0 0 0-1.232 4.63c-.202.772-.401 1.544-.634 2.308c-.226.743-.504 1.535-.91 2.21c-.422.703-.969 1.253-1.726 1.604q-.451.206-.939.306q-.691.136-1.394.165c-1.163.065-3.628.056-4.79.056l.713-2.64c.539 0 1.078.002 1.617-.013c.52-.014 1.092-.042 1.605-.163c.56-.133.984-.36 1.355-.817c.337-.416.564-.935.75-1.424c.34-.893.688-2.173.934-3.093c.277-1.041.544-2.085.812-3.129zm4.8 0l-2.072 7.68h-3.84l2.073-7.68ZM11.339 4.92h3.84q-.603 2.25-1.212 4.496c-.283 1.044-.565 2.088-.872 3.124c-.135.452-.269.903-.445 1.342c-.141.352-.3.666-.591.93a1.9 1.9 0 0 1-.734.405c-.356.112-.717.154-1.085.184c-.53.043-1.06.054-1.591.063q-2.987.03-5.974-.001a21 21 0 0 1-.954-.034a5 5 0 0 1-.632-.07a2 2 0 0 1-.412-.119c-.44-.192-.664-.575-.677-1.043q0-.396.093-.78c.076-.367.171-.728.265-1.09c.179-.691.506-1.966.762-2.638c.2-.526.464-1.05.966-1.382c.28-.186.576-.285.901-.35c.241-.05.483-.075.728-.093c.41-.03.82-.04 1.23-.047q.873-.013 1.748-.015L8.148 7.8h1.454l-.518 1.92c-.864 0-1.728-.002-2.593.003c-.252.001-.504 0-.756.016a1 1 0 0 0-.264.042c-.113.04-.17.11-.22.213c-.073.15-.115.31-.162.468a85 85 0 0 0-.503 1.857q-.054.21-.1.42q-.034.148-.05.298c-.01.11-.014.242.053.345c.068.103.182.127.29.143c.12.018.241.021.363.025q.298.008.597.008q.816.004 1.633 0c.25-.002.501-.004.752-.014c.173-.007.343-.013.513-.054c.13-.031.23-.08.318-.186q.084-.107.133-.235c.088-.209.15-.425.213-.641c.245-.83.466-1.665.692-2.499l.675-2.503l.67-2.505h3.84z"/></svg>DJI</span><span class="herramienta"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <polyline points="16 18 22 12 16 6"></polyline> <polyline points="8 6 2 12 8 18"></polyline> </svg>HTML &amp; CSS</span></div>
+    <div class="marquesina__pista" aria-hidden="true"><span class="herramienta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10.15 8.42a2.9 2.9 0 0 0-1.18-.2a14 14 0 0 0-1.09.02v3.36l.39.02h.53c.39 0 .78-.06 1.15-.18c.32-.09.6-.28.82-.53c.21-.25.31-.59.31-1.03a1.45 1.45 0 0 0-.93-1.46M19.75.3H4.25A4.25 4.25 0 0 0 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3m-7.09 11.65c-.4.56-.96.98-1.61 1.22c-.68.25-1.43.34-2.25.34l-.5-.01l-.43-.01v3.21a.12.12 0 0 1-.11.14H5.82c-.08 0-.12-.04-.12-.13V6.42c0-.07.03-.11.1-.11l.56-.01l.76-.02l.87-.02l.91-.01c.82 0 1.5.1 2.06.31c.5.17.96.45 1.34.82c.32.32.57.71.73 1.14c.15.42.23.85.23 1.3q0 1.29-.6 2.13m6.82-3.15v1.95c0 .08-.05.11-.16.11a4.35 4.35 0 0 0-1.92.37c-.19.09-.37.21-.51.37v5.1c0 .1-.04.14-.13.14h-1.97a.14.14 0 0 1-.16-.12v-5.58l-.01-.75l-.02-.78c0-.23-.02-.45-.04-.68a.1.1 0 0 1 .07-.11h1.78c.1 0 .18.07.2.16a3 3 0 0 1 .13.92c.3-.35.67-.64 1.08-.86a3.1 3.1 0 0 1 1.52-.39c.07-.01.13.04.14.11z"/></svg>Premiere Pro</span><span class="herramienta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.85 8.42c-.37-.15-.77-.21-1.18-.2c-.26 0-.49 0-.68.01c-.2-.01-.34 0-.41.01v3.36c.14.01.27.02.39.02h.53c.39 0 .78-.06 1.15-.18c.32-.09.6-.28.82-.53c.21-.25.31-.59.31-1.03c.01-.31-.07-.62-.23-.89a1.45 1.45 0 0 0-.7-.57M19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.899c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3m-7.391 11.65c-.399.56-.959.98-1.609 1.22c-.68.25-1.43.34-2.25.34c-.24 0-.4 0-.5-.01s-.24-.01-.43-.01v3.209c.01.07-.04.131-.11.141H5.52c-.08 0-.12-.041-.12-.131V6.42c0-.07.03-.11.1-.11c.17 0 .33 0 .56-.01c.24-.01.49-.01.76-.02s.56-.01.87-.02s.61-.01.91-.01c.82 0 1.5.1 2.06.31c.5.17.96.45 1.34.82c.32.32.57.71.73 1.14c.149.42.229.85.229 1.3q.002 1.29-.6 2.13m7.091 3.89c-.28.4-.671.709-1.12.891c-.49.209-1.09.318-1.811.318c-.459 0-.91-.039-1.359-.129c-.35-.061-.7-.17-1.02-.32c-.07-.039-.121-.109-.111-.189v-1.74c0-.029.011-.07.041-.09c.029-.02.06-.01.09.01c.39.23.8.391 1.24.49c.379.1.779.15 1.18.15c.38 0 .65-.051.83-.141c.16-.07.27-.24.27-.42c0-.141-.08-.27-.24-.4c-.16-.129-.489-.279-.979-.471c-.51-.18-.979-.42-1.42-.719a2.6 2.6 0 0 1-.761-.85a2.16 2.16 0 0 1-.229-1.021c0-.43.12-.84.341-1.21c.25-.4.619-.72 1.049-.92c.469-.239 1.059-.349 1.769-.349c.41 0 .83.03 1.24.09c.3.04.59.12.86.23c.039.01.08.05.1.09c.01.04.02.08.02.12v1.63c0 .04-.02.08-.05.1c-.09.02-.14.02-.18 0c-.3-.16-.62-.27-.96-.34c-.37-.08-.74-.13-1.12-.13c-.2-.01-.41.02-.601.07c-.129.03-.24.1-.31.2c-.05.08-.08.18-.08.27s.04.18.101.26c.09.11.209.2.34.27c.229.12.47.23.709.33c.541.18 1.061.43 1.541.73c.33.209.6.49.789.83c.16.318.24.67.23 1.029c.011.471-.129.94-.389 1.331"/></svg>Photoshop</span><span class="herramienta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10.53 10.73c-.1-.31-.19-.61-.29-.92s-.19-.6-.27-.89c-.08-.28-.15-.54-.22-.78h-.02c-.09.43-.2.86-.34 1.29c-.15.48-.3.98-.46 1.48c-.14.51-.29.98-.44 1.4h2.54c-.06-.211-.14-.46-.23-.721c-.09-.269-.18-.559-.27-.859M19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3M14.7 16.83h-2.091c-.069.01-.139-.04-.159-.11l-.82-2.38H7.91l-.76 2.35c-.02.09-.1.15-.19.141H5.08c-.11 0-.14-.061-.11-.18L8.19 7.38c.03-.1.06-.21.1-.33c.04-.21.06-.43.06-.65c-.01-.05.03-.1.08-.11h2.59c.08 0 .12.03.13.08l3.65 10.3c.03.109 0 .16-.1.16m3.4-.15c0 .11-.039.16-.129.16H16.01c-.1 0-.15-.061-.15-.16v-7.7c0-.1.041-.14.131-.14h1.98c.09 0 .129.05.129.14zm-.209-9.03a1.18 1.18 0 0 1-.911.35c-.33.01-.65-.12-.891-.35a1.3 1.3 0 0 1-.34-.92c-.01-.34.12-.66.359-.89c.242-.23.562-.35.892-.35c.391 0 .689.12.91.35c.22.24.34.56.33.89c.01.34-.11.67-.349.92"/></svg>Illustrator</span><span class="herramienta"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"> <path d="M0 0h24v24H0z" fill="none"/> <path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10s10-4.48 10-10S17.52 2 12 2m-.39 16.5c-2.95 0-4.86-2.21-4.86-5.56c0-4.32 2.99-7.45 6.36-7.45c2.04 0 3.25 1.03 3.25 2.42s-1.04 2.46-1.93 2.46c-.22 0-.33-.11-.33-.29c0-.4.64-1 .64-2.13c0-.95-.58-1.55-1.53-1.55c-2.04 0-4.36 2.41-4.36 6.58c0 2.46 1.22 4.24 3.19 4.24c1.71 0 3.18-1.22 4.03-2.96c.08-.15.15-.22.23-.22c.12 0 .23.1.23.33c0 1.01-1.81 4.12-4.94 4.12Z"/> </svg>Canva</span><span class="herramienta"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"> <path d="M0 0h512v512H0z" fill="none"/> <path fill="currentColor" d="M512 138.4V58.5l-96 50.4v-3c0-31.8-22.8-51-55.8-51H55.8C21 54.9 0 74.1 0 106v80.4L134.4 256L0 326.2v80.4C0 437.8 21 457 55.8 457h304.3c33 0 55.8-19.2 55.8-50.4v-4.2l96 51v-81L288.7 256zM211.3 295.6l165.1 86.5H45.6zM375.2 130l-163.9 85.8L45.6 130z"/> </svg>CapCut</span><span class="herramienta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M0 0v11.408h11.408V0zm12.594 0v11.408H24V0zM0 12.594V24h11.408V12.594zm12.594 0V24H24V12.594z"/></svg>Microsoft 365</span><span class="herramienta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133c-1.147 1.147-2.933 2.4-6.053 2.4c-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0C5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36c2.16-2.16 2.84-5.213 2.84-7.667c0-.76-.053-1.467-.173-2.053z"/></svg>Google Workspace</span><span class="herramienta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m4.714 15.956l4.718-2.648l.079-.23l-.08-.128h-.23l-.79-.048l-2.695-.073l-2.337-.097l-2.265-.122l-.57-.121l-.535-.704l.055-.353l.48-.321l.685.06l1.518.104l2.277.157l1.651.098l2.447.255h.389l.054-.158l-.133-.097l-.103-.098l-2.356-1.596l-2.55-1.688l-1.336-.972l-.722-.491L2 6.223l-.158-1.008l.656-.722l.88.06l.224.061l.893.686l1.906 1.476l2.49 1.833l.364.304l.146-.104l.018-.072l-.164-.274l-1.354-2.446l-1.445-2.49l-.644-1.032l-.17-.619a3 3 0 0 1-.103-.729L6.287.133L6.7 0l.995.134l.42.364l.619 1.415L9.735 4.14l1.555 3.03l.455.898l.243.832l.09.255h.159V9.01l.127-1.706l.237-2.095l.23-2.695l.08-.76l.376-.91l.747-.492l.583.28l.48.685l-.067.444l-.286 1.851l-.558 2.903l-.365 1.942h.213l.243-.242l.983-1.306l1.652-2.064l.728-.82l.85-.904l.547-.431h1.032l.759 1.129l-.34 1.166l-1.063 1.347l-.88 1.142l-1.263 1.7l-.79 1.36l.074.11l.188-.02l2.853-.606l1.542-.28l1.84-.315l.832.388l.09.395l-.327.807l-1.967.486l-2.307.462l-3.436.813l-.043.03l.049.061l1.548.146l.662.036h1.62l3.018.225l.79.522l.473.638l-.08.485l-1.213.62l-1.64-.389l-3.825-.91l-1.31-.329h-.183v.11l1.093 1.068l2.003 1.81l2.508 2.33l.127.578l-.321.455l-.34-.049l-2.204-1.657l-.85-.747l-1.925-1.62h-.127v.17l.443.649l2.343 3.521l.122 1.08l-.17.353l-.607.213l-.668-.122l-1.372-1.924l-1.415-2.168l-1.141-1.943l-.14.08l-.674 7.254l-.316.37l-.728.28l-.607-.461l-.322-.747l.322-1.476l.388-1.924l.316-1.53l.285-1.9l.17-.632l-.012-.042l-.14.018l-1.432 1.967l-2.18 2.945l-1.724 1.845l-.413.164l-.716-.37l.066-.662l.401-.589l2.386-3.036l1.439-1.882l.929-1.086l-.006-.158h-.055L4.138 18.56l-1.13.146l-.485-.456l.06-.746l.231-.243l1.907-1.312Z"/></svg>Claude</span><span class="herramienta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.2 7.8a717 717 0 0 0-1.232 4.63c-.202.772-.401 1.544-.634 2.308c-.226.743-.504 1.535-.91 2.21c-.422.703-.969 1.253-1.726 1.604q-.451.206-.939.306q-.691.136-1.394.165c-1.163.065-3.628.056-4.79.056l.713-2.64c.539 0 1.078.002 1.617-.013c.52-.014 1.092-.042 1.605-.163c.56-.133.984-.36 1.355-.817c.337-.416.564-.935.75-1.424c.34-.893.688-2.173.934-3.093c.277-1.041.544-2.085.812-3.129zm4.8 0l-2.072 7.68h-3.84l2.073-7.68ZM11.339 4.92h3.84q-.603 2.25-1.212 4.496c-.283 1.044-.565 2.088-.872 3.124c-.135.452-.269.903-.445 1.342c-.141.352-.3.666-.591.93a1.9 1.9 0 0 1-.734.405c-.356.112-.717.154-1.085.184c-.53.043-1.06.054-1.591.063q-2.987.03-5.974-.001a21 21 0 0 1-.954-.034a5 5 0 0 1-.632-.07a2 2 0 0 1-.412-.119c-.44-.192-.664-.575-.677-1.043q0-.396.093-.78c.076-.367.171-.728.265-1.09c.179-.691.506-1.966.762-2.638c.2-.526.464-1.05.966-1.382c.28-.186.576-.285.901-.35c.241-.05.483-.075.728-.093c.41-.03.82-.04 1.23-.047q.873-.013 1.748-.015L8.148 7.8h1.454l-.518 1.92c-.864 0-1.728-.002-2.593.003c-.252.001-.504 0-.756.016a1 1 0 0 0-.264.042c-.113.04-.17.11-.22.213c-.073.15-.115.31-.162.468a85 85 0 0 0-.503 1.857q-.054.21-.1.42q-.034.148-.05.298c-.01.11-.014.242.053.345c.068.103.182.127.29.143c.12.018.241.021.363.025q.298.008.597.008q.816.004 1.633 0c.25-.002.501-.004.752-.014c.173-.007.343-.013.513-.054c.13-.031.23-.08.318-.186q.084-.107.133-.235c.088-.209.15-.425.213-.641c.245-.83.466-1.665.692-2.499l.675-2.503l.67-2.505h3.84z"/></svg>DJI</span><span class="herramienta"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <polyline points="16 18 22 12 16 6"></polyline> <polyline points="8 6 2 12 8 18"></polyline> </svg>HTML &amp; CSS</span></div>
+  </div>
+</section>
+
+<!-- ================= CIFRAS ================= -->
+<section class="seccion" style="padding-top:2rem" aria-labelledby="t-cifras">
+  <div class="contenedor">
+    <div class="seccion__cabecera revelar">
+      <div><span class="eyebrow">Comunidad</span><h2 class="seccion__titulo" id="t-cifras">Contenido que ya tiene <span class="serif acento">audiencia</span>.</h2></div>
+      <p class="seccion__texto">Formatos cortos, estilo de vida y tecnología en TikTok e Instagram; vlogs y reseñas en YouTube; transmisiones en Twitch.</p>
+    </div>
+    <div class="cifras">
+      <article class="cifra revelar"><div class="cifra__num"><em>+</em><span data-contar="3663">0</span></div><p>Seguidores en cinco plataformas</p></article>
+      <article class="cifra revelar" data-retraso="1"><div class="cifra__num"><span data-contar="739.4" data-decimales="1">0</span><em>k</em></div><p>Minutos vistos en Twitch</p></article>
+      <article class="cifra revelar" data-retraso="2"><div class="cifra__num"><span data-contar="59.5" data-decimales="1">0</span><em>k</em></div><p>Vistas totales en YouTube</p></article>
+      <article class="cifra revelar" data-retraso="3"><div class="cifra__num"><span data-contar="13.5" data-decimales="1">0</span><em>k</em></div><p>Espectadores únicos en Twitch</p></article>
+    </div>
+    <p class="nota-fuente">Datos tomados del media kit actual de byResa.</p>
+  </div>
+</section>
+
+<!-- ================= SOBRE MÍ ================= -->
+<section class="seccion" id="sobre-mi" aria-labelledby="t-sobre">
+  <div class="contenedor manifiesto">
+    <figure class="retrato revelar" style="margin:0">
+      <picture><source srcset="images/raul-perfil.webp" type="image/webp"><img src="images/raul-perfil.jpg" alt="Fotografía de Raúl Salgado" loading="lazy" id="retrato-img"></picture>
+      <figcaption>Raúl Salgado · Guadalajara, Jalisco</figcaption>
+    </figure>
+    <div>
+      <span class="eyebrow" id="t-sobre">Sobre mí</span>
+      <p class="manifiesto__frase" id="frase">Conecto la estructura financiera y operativa de un negocio con la narrativa que proyecta hacia sus clientes.</p>
+      <p class="manifiesto__p revelar">Soy <strong>Raúl Salgado</strong>, estudiante de Marketing en la Universidad de Guadalajara. Mi enfoque fusiona la <strong>estrategia logística, administrativa y comercial</strong> con la mercadotecnia creativa, la creación de contenido y la producción audiovisual.</p>
+      <p class="manifiesto__p revelar">Evalúo desde la reputación digital hasta la experiencia real en el punto de venta, para estructurar planes que <strong>atraigan clientes de forma constante</strong>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICIOS ================= -->
+<section class="seccion" id="servicios" style="padding-top:0" aria-labelledby="t-serv">
+  <div class="contenedor">
+    <div class="seccion__cabecera revelar">
+      <div><span class="eyebrow">Servicios</span><h2 class="seccion__titulo" id="t-serv">Del diagnóstico a la <span class="serif acento">pantalla</span>.</h2></div>
+      <p class="seccion__texto">Un mismo proceso: entender el negocio, planear con objetivos medibles y producir el contenido que lo comunica.</p>
+    </div>
+    <div class="servicios">
+      <article class="servicio revelar"><span class="servicio__brillo"></span><span class="servicio__num">01</span>
+        <h3>Diagnóstico Estratégico</h3><p>Analizo a fondo tu marca e identifico áreas de oportunidad, evaluando la dispersión del control en tus procesos comerciales y digitales.</p>
+        <div class="servicio__tags"><span>Auditoría 360°</span><span>Punto de venta</span><span>Reputación digital</span></div></article>
+      <article class="servicio revelar" data-retraso="1"><span class="servicio__brillo"></span><span class="servicio__num">02</span>
+        <h3>Planeación Estratégica</h3><p>Estrategias a mediano y largo plazo con planes tácticos mensuales orientados a objetivos medibles de posicionamiento y rentabilidad.</p>
+        <div class="servicio__tags"><span>Plan mensual</span><span>KPIs</span><span>Logística</span></div></article>
+      <article class="servicio revelar" data-retraso="2"><span class="servicio__brillo"></span><span class="servicio__num">03</span>
+        <h3>Creación de Contenido</h3><p>Producción de foto y video de alto impacto, campañas creativas y layouts dinámicos optimizados para plataformas digitales.</p>
+        <div class="servicio__tags"><span>Foto</span><span>Video</span><span>Empaque</span></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRABAJO ================= -->
+<section class="seccion" id="trabajo" style="padding-top:0" aria-labelledby="t-trab">
+  <div class="contenedor">
+    <div class="seccion__cabecera revelar">
+      <div><span class="eyebrow">Trabajo seleccionado</span><h2 class="seccion__titulo" id="t-trab">Proyectos <span class="serif acento">destacados</span>.</h2></div>
+      <a href="portafolio.html" class="btn">Portafolio completo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </div>
+    <div class="proyectos">
+      <a class="proyecto revelar" href="portafolio.html">
+        <div class="proyecto__media"><img src="images/hero.jpg" alt="Producción audiovisual e identidad de marca" loading="lazy"></div>
+        <div class="proyecto__info"><span class="proyecto__cat">Identidad de marca &amp; contenidos</span><h3>Diseño visual &amp; producción digital</h3>
+          <p>Logotipos, sistemas de empaque y campañas audiovisuales estructuradas para conectar emocionalmente con tu audiencia.</p></div>
+      </a>
+      <a class="proyecto revelar" data-retraso="1" href="portafolio.html">
+        <div class="proyecto__media"><picture><source srcset="images/webfondo.webp" type="image/webp"><img src="images/webfondo.jpg" alt="Diagnóstico y estrategia comercial" loading="lazy"></picture></div>
+        <div class="proyecto__info"><span class="proyecto__cat">Diagnóstico &amp; planeación</span><h3>Análisis comercial 360° &amp; táctica</h3>
+          <p>Auditoría de procesos de venta y presencia online, con planes de acción mensuales para rentabilidad, retención y logística.</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ESCRITORIO ================= -->
+<section class="seccion escritorio-seccion" id="escritorio" aria-labelledby="t-esc">
+  <div class="contenedor">
+    <div class="seccion__cabecera revelar">
+      <div><span class="eyebrow">byResa. OS</span><h2 class="seccion__titulo" id="t-esc">Explora mi <span class="serif acento">escritorio</span>.</h2></div>
+      <p class="seccion__texto">Abre las apps del dock: notas sobre cómo trabajo, el media kit en vivo, proyectos y la terminal de diagnóstico. Arrastra las ventanas.</p>
+    </div>
+    <div class="pantalla revelar" id="pantalla">
+      <div class="pantalla__fondo"></div>
+      <div class="barra-menu"><b>byResa.</b><span id="app-activa">Escritorio</span><span>Archivo</span><span>Ver</span><span class="reloj" id="reloj">GDL --:--</span></div>
+      <div class="fondo-marca"><div><div class="fondo-marca__logo"><small>by</small>Resa.</div><p>MARKETER &amp; CONTENT CREATOR</p></div></div>
+
+      <div class="ventana" id="v-notas" role="dialog" aria-label="Notas">
+        <div class="ventana__barra"><div class="semaforo"><button data-cerrar aria-label="Cerrar Notas"></button><button tabindex="-1" aria-hidden="true"></button><button tabindex="-1" aria-hidden="true"></button></div><span class="ventana__titulo">Notas</span></div>
+        <div class="ventana__cuerpo"><div class="notas">
+          <div class="notas__lista" role="tablist">
+            <button class="activa" data-nota="0" role="tab"><b>bienvenido</b><small>Hola, soy Raúl Salgado.</small></button>
+            <button data-nota="1" role="tab"><b>mi enfoque</b><small>Estrategia + creatividad</small></button>
+            <button data-nota="2" role="tab"><b>cómo trabajo</b><small>Diagnóstico, plan, contenido</small></button>
+          </div>
+          <div class="notas__texto" id="nota-texto"></div>
+        </div></div>
+      </div>
+
+      <div class="ventana" id="v-media" role="dialog" aria-label="Media Kit">
+        <div class="ventana__barra"><div class="semaforo"><button data-cerrar aria-label="Cerrar Media Kit"></button><button tabindex="-1" aria-hidden="true"></button><button tabindex="-1" aria-hidden="true"></button></div><span class="ventana__titulo">Media Kit</span></div>
+        <div class="ventana__cuerpo"><div class="mk"><div class="mk__tabs" id="mk-tabs"></div><div id="mk-panel"></div></div></div>
+      </div>
+
+      <div class="ventana" id="v-proyectos" role="dialog" aria-label="Proyectos">
+        <div class="ventana__barra"><div class="semaforo"><button data-cerrar aria-label="Cerrar Proyectos"></button><button tabindex="-1" aria-hidden="true"></button><button tabindex="-1" aria-hidden="true"></button></div><span class="ventana__titulo">Proyectos — 2 elementos</span></div>
+        <div class="ventana__cuerpo"><div class="finder">
+          <figure><img src="images/hero.jpg" alt="Diseño visual y producción digital" loading="lazy"><figcaption><b>Diseño visual &amp; producción digital</b>Identidad de marca &amp; contenidos</figcaption></figure>
+          <figure><picture><source srcset="images/webfondo.webp" type="image/webp"><img src="images/webfondo.jpg" alt="Análisis comercial 360°" loading="lazy"></picture><figcaption><b>Análisis comercial 360° &amp; táctica</b>Diagnóstico &amp; planeación</figcaption></figure>
+        </div></div>
+      </div>
+
+      <div class="ventana" id="v-terminal" role="dialog" aria-label="Terminal">
+        <div class="ventana__barra"><div class="semaforo"><button data-cerrar aria-label="Cerrar Terminal"></button><button tabindex="-1" aria-hidden="true"></button><button tabindex="-1" aria-hidden="true"></button></div><span class="ventana__titulo">diagnostico — zsh</span></div>
+        <div class="ventana__cuerpo"><div class="terminal" id="terminal" aria-live="polite"></div></div>
+      </div>
+
+      <div class="ventana" id="v-correo" role="dialog" aria-label="Correo">
+        <div class="ventana__barra"><div class="semaforo"><button data-cerrar aria-label="Cerrar Correo"></button><button tabindex="-1" aria-hidden="true"></button><button tabindex="-1" aria-hidden="true"></button></div><span class="ventana__titulo">Mensaje nuevo</span></div>
+        <div class="ventana__cuerpo"><div class="correo">
+          <label>Para</label><div>Raúl Salgado · byResa.</div>
+          <label>Asunto</label><div>Quiero mejorar la estrategia de mi marca</div>
+          <a href="#contacto" data-ir-contacto>Escribir mensaje →</a>
+        </div></div>
+      </div>
+
+      <div class="dock" role="toolbar" aria-label="Aplicaciones">
+        <button class="dock__app app-notas" data-app="v-notas" data-nombre="Notas" aria-label="Abrir Notas"><svg viewBox="0 0 24 24" fill="none" stroke="#5a4300" stroke-width="2" stroke-linecap="round"><path d="M7 8h10M7 12h10M7 16h6"/></svg></button>
+        <button class="dock__app app-media" data-app="v-media" data-nombre="Media Kit" aria-label="Abrir Media Kit"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M5 19V11M10 19V5M15 19v-6M20 19V8"/></svg></button>
+        <button class="dock__app app-proyectos" data-app="v-proyectos" data-nombre="Proyectos" aria-label="Abrir Proyectos"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></button>
+        <button class="dock__app app-terminal" data-app="v-terminal" data-nombre="Terminal" aria-label="Abrir Terminal"><svg viewBox="0 0 24 24" fill="none" stroke="#c9f7d6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 4 4-4 4M12 16h7"/></svg></button>
+        <button class="dock__app app-correo" data-app="v-correo" data-nombre="Correo" aria-label="Abrir Correo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIOS ================= -->
+<section class="seccion" aria-labelledby="t-test">
+  <div class="contenedor">
+    <div class="seccion__cabecera revelar">
+      <div><span class="eyebrow">Testimonios</span><h2 class="seccion__titulo" id="t-test">Lo que dicen de <span class="serif acento">nuestro trabajo</span>.</h2></div>
+    </div>
+    <div class="testimonios">
+      <figure class="testimonio revelar" style="margin:0"><blockquote>Raúl aportó una visión estratégica impecable en el desarrollo de nuestras campañas digitales y el diseño del tríptico informativo. Su enfoque ordenado y creativo multiplicó el impacto de nuestro mensaje.</blockquote>
+        <figcaption class="testimonio__autor"><span class="testimonio__avatar">UD</span><div><b>Mi Último Deseo A.C.</b><span>Colaboración Institucional</span></div></figcaption></figure>
+      <figure class="testimonio revelar" data-retraso="1" style="margin:0"><blockquote>Excelente capacidad para estructurar maquetas comerciales y ejecutar proyectos de diseño desde cero. Su atención al detalle en la logística de empaque y desarrollo de producto es excepcional.</blockquote>
+        <figcaption class="testimonio__autor"><span class="testimonio__avatar">UDG</span><div><b>Gestión de Diseño UdeG</b><span>Coordinación de Proyecto</span></div></figcaption></figure>
+      <figure class="testimonio revelar" data-retraso="2" style="margin:0"><blockquote>Destaca por sus diagnósticos de marca 360 grados profundamente analíticos. Logró alinear nuestra identidad digital con la experiencia física en el punto de venta de forma muy rentable.</blockquote>
+        <figcaption class="testimonio__autor"><span class="testimonio__avatar">MC</span><div><b>Consultoría de Marca Local</b><span>Liderazgo Comercial</span></div></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACTO ================= -->
+<section class="seccion" id="contacto" style="padding-top:0" aria-labelledby="t-cont">
+  <div class="contenedor">
+    <div class="cta revelar">
+      <div>
+        <span class="eyebrow">Contacto</span>
+        <h2 id="t-cont">Lo próximo puede ser <span class="serif acento">tu marca</span>.</h2>
+        <p>Cuéntame sobre las necesidades de tu marca o negocio. Analicemos juntos cómo optimizar tu estrategia comercial y digital.</p>
+      </div>
+      <form class="form" id="form-contacto">
+        <input type="hidden" name="access_key" value="c5199a31-2568-4978-be46-f0791913d778">
+        <input type="hidden" name="subject" value="Nuevo mensaje desde byResa.com">
+        <input type="checkbox" name="botcheck" class="hidden" style="display: none;" tabindex="-1" autocomplete="off">
+        <div class="form__fila">
+          <div class="campo"><input id="nombre" name="nombre" placeholder=" " autocomplete="name" required><label for="nombre">Nombre</label></div>
+          <div class="campo"><input id="telefono" name="telefono" type="tel" placeholder=" " autocomplete="tel"><label for="telefono">Teléfono</label></div>
         </div>
-    </header>
+        <div class="campo"><input id="correo" name="correo" type="email" placeholder=" " autocomplete="email" required><label for="correo">Correo</label></div>
+        <div class="campo"><textarea id="mensaje" name="mensaje" placeholder=" " required></textarea><label for="mensaje">Mensaje</label></div>
+        <input class="btn btn--solido" type="submit" id="btn-enviar" value="Enviar mensaje">
+        <p class="form__estado" id="mensaje-respuesta" role="status" style="display: none;"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
 
-    <main>
-        <!-- Hero Cinemático Minimalista -->
-        <section id="inicio" class="hero-apple">
-            <div class="hero-contenido contenedor">
-                <div class="hero-texto animate-fade-in">
-                    <h2 class="typing-container">
-                        <span id="texto-tipeado"></span><span class="cursor-tipeado">|</span>
-                    </h2>
-                    <div class="ubi">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                            <circle cx="12" cy="10" r="3"></circle>
-                        </svg>
-                        <p>Guadalajara, Jalisco</p>
-                    </div>
-                    <a class="boton-apple" href="#contacto">Contactar</a>
-                </div>
+<footer class="footer">
+  <div class="contenedor">
+    <div class="footer__redes">
+      <a class="red" href="https://www.instagram.com/rauledsalgado/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.03.084c-1.277.06-2.149.264-2.91.563a5.9 5.9 0 0 0-2.124 1.388a5.9 5.9 0 0 0-1.38 2.127C.321 4.926.12 5.8.064 7.076s-.069 1.688-.063 4.947s.021 3.667.083 4.947c.061 1.277.264 2.149.563 2.911c.308.789.72 1.457 1.388 2.123a5.9 5.9 0 0 0 2.129 1.38c.763.295 1.636.496 2.913.552c1.278.056 1.689.069 4.947.063s3.668-.021 4.947-.082c1.28-.06 2.147-.265 2.91-.563a5.9 5.9 0 0 0 2.123-1.388a5.9 5.9 0 0 0 1.38-2.129c.295-.763.496-1.636.551-2.912c.056-1.28.07-1.69.063-4.948c-.006-3.258-.02-3.667-.081-4.947c-.06-1.28-.264-2.148-.564-2.911a5.9 5.9 0 0 0-1.387-2.123a5.9 5.9 0 0 0-2.128-1.38c-.764-.294-1.636-.496-2.914-.55C15.647.009 15.236-.006 11.977 0S8.31.021 7.03.084m.14 21.693c-1.17-.05-1.805-.245-2.228-.408a3.7 3.7 0 0 1-1.382-.895a3.7 3.7 0 0 1-.9-1.378c-.165-.423-.363-1.058-.417-2.228c-.06-1.264-.072-1.644-.08-4.848c-.006-3.204.006-3.583.061-4.848c.05-1.169.246-1.805.408-2.228c.216-.561.477-.96.895-1.382a3.7 3.7 0 0 1 1.379-.9c.423-.165 1.057-.361 2.227-.417c1.265-.06 1.644-.072 4.848-.08c3.203-.006 3.583.006 4.85.062c1.168.05 1.804.244 2.227.408c.56.216.96.475 1.382.895s.681.817.9 1.378c.165.422.362 1.056.417 2.227c.06 1.265.074 1.645.08 4.848c.005 3.203-.006 3.583-.061 4.848c-.051 1.17-.245 1.805-.408 2.23c-.216.56-.477.96-.896 1.38a3.7 3.7 0 0 1-1.378.9c-.422.165-1.058.362-2.226.418c-1.266.06-1.645.072-4.85.079s-3.582-.006-4.848-.06m9.783-16.192a1.44 1.44 0 1 0 1.437-1.442a1.44 1.44 0 0 0-1.437 1.442M5.839 12.012a6.161 6.161 0 1 0 12.323-.024a6.162 6.162 0 0 0-12.323.024M8 12.008A4 4 0 1 1 12.008 16A4 4 0 0 1 8 12.008"/></svg>Instagram</a>
+      <a class="red" href="https://www.tiktok.com/@rauledsalgado" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02c.08 1.53.63 3.09 1.75 4.17c1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97c-.57-.26-1.1-.59-1.62-.93c-.01 2.92.01 5.84-.02 8.75c-.08 1.4-.54 2.79-1.35 3.94c-1.31 1.92-3.58 3.17-5.91 3.21c-1.43.08-2.86-.31-4.08-1.03c-2.02-1.19-3.44-3.37-3.65-5.71c-.02-.5-.03-1-.01-1.49c.18-1.9 1.12-3.72 2.58-4.96c1.66-1.44 3.98-2.13 6.15-1.72c.02 1.48-.04 2.96-.04 4.44c-.99-.32-2.15-.23-3.02.37c-.63.41-1.11 1.04-1.36 1.75c-.21.51-.15 1.07-.14 1.61c.24 1.64 1.82 3.02 3.5 2.87c1.12-.01 2.19-.66 2.77-1.61c.19-.33.4-.67.41-1.06c.1-1.79.06-3.57.07-5.36c.01-4.03-.01-8.05.02-12.07"/></svg>TikTok</a>
+      <a class="red" href="https://x.com/RESAMOKAS" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.234 10.162L22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299l-.929-1.329L3.076 1.56h3.182l5.965 8.532l.929 1.329l7.754 11.09h-3.182z"/></svg>X</a>
+      <a class="red" href="https://www.youtube.com/@RESAMOKAS" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.498 6.186a3.02 3.02 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.02 3.02 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.02 3.02 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.02 3.02 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814M9.545 15.568V8.432L15.818 12z"/></svg>YouTube</a>
+      <a class="red" href="https://www.youtube.com/@byresa" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.498 6.186a3.02 3.02 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.02 3.02 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.02 3.02 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.02 3.02 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814M9.545 15.568V8.432L15.818 12z"/></svg>byresa.</a>
+      <a class="red" href="https://www.twitch.tv/resamokas" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg>Twitch</a>
+    </div>
+    <p class="footer__marca" aria-hidden="true"><small>by</small>Resa.</p>
+    <div class="footer__base"><span>Todos los derechos reservados. Raúl Salgado.</span><span id="reloj-pie">Guadalajara, Jalisco</span></div>
+  </div>
+</footer>
 
-                <!-- Ventana de Interfaz Flotante (Mockup Interactivo) -->
-                <div class="hero-mockup animate-slide-up">
-                    <div class="ventana-header">
-                        <span class="punto rojo"></span>
-                        <span class="punto verde"></span>
-                        <span class="punto amarillo"></span>
-                    </div>
-                    <div class="ventana-cuerpo">
-                        <div class="linea-codigo"><span>🔍 DIAGNÓSTICO: EJECUTANDO CONTROL...</span> OK</div>
-                        <div class="linea-codigo"><span>📈 PLANEACIÓN: ESTRATEGIA MENSUAL...</span> EN CURSO</div>
-                        <div class="linea-codigo"><span>📸 CONTENIDO: PRODUCCIÓN AUDIOVISUAL...</span> OPTIMIZADA</div>
-                    </div>
-                </div>
-            </div>
+<div class="cursor-ver" id="cursor-ver" aria-hidden="true">Ver</div>
 
-            <!-- Indicador de Scroll Estilo Apple -->
-            <div class="scroll-indicator animate-fade-in">
-                <div class="mouse-icon">
-                    <div class="mouse-wheel"></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Sección Sobre Mí (Estilo Apple Editorial Limpio) -->
-        <section id="sobre-mi" class="sobre-mi-apple seccion-separada revelar-scroll">
-            <div class="grid-sobre-mi-apple contenedor">
-                <div class="perfil-texto-apple">
-                    <h2>Sobre Mí</h2>
-                    
-                    <p class="introduccion">
-                        ¡Hola! Soy <strong>Raúl Salgado</strong>, estudiante de Marketing en la Universidad de Guadalajara.
-                    </p>
-                    
-                    <p class="cuerpo-perfil">
-                        Mi enfoque fusiona la <strong>estrategia logística, administrativa y comercial</strong> con una profunda pasión por la mercadotecnia creativa, la creación de contenido y la producción audiovisual. Me apasiona conectar la estructura financiera y operativa de un negocio con la narrativa que proyecta hacia sus clientes.
-                    </p>
-                    
-                    <p class="cuerpo-perfil">
-                        Me especializo en <strong>diagnósticos estratégicos</strong> para marcas y comercios. Evalúo desde la reputación digital hasta la experiencia real en el punto de venta, asegurando que lo que una empresa comunica en redes esté alineado con lo que sus clientes viven día a día.
-                    </p>
-
-                    <p class="cuerpo-perfil">
-                        Mi objetivo es estructurar planes de trabajo enfocados en <strong>atraer clientes de forma constante</strong>, bajo una lógica que equilibra el marketing creativo y el estratégico comercial.
-                    </p>
-                </div>
-                
-                <div class="perfil-foto-apple">
-                    <div class="marco-foto-apple">
-                        <picture><source srcset="images/raul-perfil.webp" type="image/webp"><img src="images/raul-perfil.jpg" alt="Fotografía de Raúl Salgado" width="900" height="1199"></picture>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Sección: Herramientas Aplicadas -->
-        <section class="herramientas-apple seccion-separada revelar-bento">
-            <div class="contenedor">
-                <h2>Herramientas Aplicadas</h2>
-                <div class="grid-herramientas">
-                    <!-- 1. Premiere Pro -->
-                    <div class="item-herramienta" title="Adobe Premiere Pro">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="3.6rem" height="3.6rem" viewBox="0 0 24 24" role="img" aria-label="Premiere Pro">
-                            <path fill="currentColor" d="M10.15 8.42a2.9 2.9 0 0 0-1.18-.2a14 14 0 0 0-1.09.02v3.36l.39.02h.53c.39 0 .78-.06 1.15-.18c.32-.09.6-.28.82-.53c.21-.25.31-.59.31-1.03a1.45 1.45 0 0 0-.93-1.46M19.75.3H4.25A4.25 4.25 0 0 0 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3m-7.09 11.65c-.4.56-.96.98-1.61 1.22c-.68.25-1.43.34-2.25.34l-.5-.01l-.43-.01v3.21a.12.12 0 0 1-.11.14H5.82c-.08 0-.12-.04-.12-.13V6.42c0-.07.03-.11.1-.11l.56-.01l.76-.02l.87-.02l.91-.01c.82 0 1.5.1 2.06.31c.5.17.96.45 1.34.82c.32.32.57.71.73 1.14c.15.42.23.85.23 1.3q0 1.29-.6 2.13m6.82-3.15v1.95c0 .08-.05.11-.16.11a4.35 4.35 0 0 0-1.92.37c-.19.09-.37.21-.51.37v5.1c0 .1-.04.14-.13.14h-1.97a.14.14 0 0 1-.16-.12v-5.58l-.01-.75l-.02-.78c0-.23-.02-.45-.04-.68a.1.1 0 0 1 .07-.11h1.78c.1 0 .18.07.2.16a3 3 0 0 1 .13.92c.3-.35.67-.64 1.08-.86a3.1 3.1 0 0 1 1.52-.39c.07-.01.13.04.14.11z"/>
-                        </svg>
-                    </div>
-                    <!-- 2. Photoshop -->
-                    <div class="item-herramienta" title="Adobe Photoshop">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="3.6rem" height="3.6rem" viewBox="0 0 24 24" role="img" aria-label="Photoshop">
-                            <path fill="currentColor" d="M9.85 8.42c-.37-.15-.77-.21-1.18-.2c-.26 0-.49 0-.68.01c-.2-.01-.34 0-.41.01v3.36c.14.01.27.02.39.02h.53c.39 0 .78-.06 1.15-.18c.32-.09.6-.28.82-.53c.21-.25.31-.59.31-1.03c.01-.31-.07-.62-.23-.89a1.45 1.45 0 0 0-.7-.57M19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.899c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3m-7.391 11.65c-.399.56-.959.98-1.609 1.22c-.68.25-1.43.34-2.25.34c-.24 0-.4 0-.5-.01s-.24-.01-.43-.01v3.209c.01.07-.04.131-.11.141H5.52c-.08 0-.12-.041-.12-.131V6.42c0-.07.03-.11.1-.11c.17 0 .33 0 .56-.01c.24-.01.49-.01.76-.02s.56-.01.87-.02s.61-.01.91-.01c.82 0 1.5.1 2.06.31c.5.17.96.45 1.34.82c.32.32.57.71.73 1.14c.149.42.229.85.229 1.3q.002 1.29-.6 2.13m7.091 3.89c-.28.4-.671.709-1.12.891c-.49.209-1.09.318-1.811.318c-.459 0-.91-.039-1.359-.129c-.35-.061-.7-.17-1.02-.32c-.07-.039-.121-.109-.111-.189v-1.74c0-.029.011-.07.041-.09c.029-.02.06-.01.09.01c.39.23.8.391 1.24.49c.379.1.779.15 1.18.15c.38 0 .65-.051.83-.141c.16-.07.27-.24.27-.42c0-.141-.08-.27-.24-.4c-.16-.129-.489-.279-.979-.471c-.51-.18-.979-.42-1.42-.719a2.6 2.6 0 0 1-.761-.85a2.16 2.16 0 0 1-.229-1.021c0-.43.12-.84.341-1.21c.25-.4.619-.72 1.049-.92c.469-.239 1.059-.349 1.769-.349c.41 0 .83.03 1.24.09c.3.04.59.12.86.23c.039.01.08.05.1.09c.01.04.02.08.02.12v1.63c0 .04-.02.08-.05.1c-.09.02-.14.02-.18 0c-.3-.16-.62-.27-.96-.34c-.37-.08-.74-.13-1.12-.13c-.2-.01-.41.02-.601.07c-.129.03-.24.1-.31.2c-.05.08-.08.18-.08.27s.04.18.101.26c.09.11.209.2.34.27c.229.12.47.23.709.33c.541.18 1.061.43 1.541.73c.33.209.6.49.789.83c.16.318.24.67.23 1.029c.011.471-.129.94-.389 1.331"/>
-                        </svg>
-                    </div>
-                    <!-- 3. Illustrator -->
-                    <div class="item-herramienta" title="Adobe Illustrator">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="3.6rem" height="3.6rem" viewBox="0 0 24 24" role="img" aria-label="Illustrator">
-                            <path fill="currentColor" d="M10.53 10.73c-.1-.31-.19-.61-.29-.92s-.19-.6-.27-.89c-.08-.28-.15-.54-.22-.78h-.02c-.09.43-.2.86-.34 1.29c-.15.48-.3.98-.46 1.48c-.14.51-.29.98-.44 1.4h2.54c-.06-.211-.14-.46-.23-.721c-.09-.269-.18-.559-.27-.859M19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3M14.7 16.83h-2.091c-.069.01-.139-.04-.159-.11l-.82-2.38H7.91l-.76 2.35c-.02.09-.1.15-.19.141H5.08c-.11 0-.14-.061-.11-.18L8.19 7.38c.03-.1.06-.21.1-.33c.04-.21.06-.43.06-.65c-.01-.05.03-.1.08-.11h2.59c.08 0 .12.03.13.08l3.65 10.3c.03.109 0 .16-.1.16m3.4-.15c0 .11-.039.16-.129.16H16.01c-.1 0-.15-.061-.15-.16v-7.7c0-.1.041-.14.131-.14h1.98c.09 0 .129.05.129.14zm-.209-9.03a1.18 1.18 0 0 1-.911.35c-.33.01-.65-.12-.891-.35a1.3 1.3 0 0 1-.34-.92c-.01-.34.12-.66.359-.89c.242-.23.562-.35.892-.35c.391 0 .689.12.91.35c.22.24.34.56.33.89c.01.34-.11.67-.349.92"/>
-                        </svg>
-                    </div>
-                    <!-- 4. Canva -->
-                    <div class="item-herramienta" title="Canva">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="3.6rem" height="3.6rem" viewBox="0 0 24 24">
-                            <path d="M0 0h24v24H0z" fill="none"/>
-                            <path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10s10-4.48 10-10S17.52 2 12 2m-.39 16.5c-2.95 0-4.86-2.21-4.86-5.56c0-4.32 2.99-7.45 6.36-7.45c2.04 0 3.25 1.03 3.25 2.42s-1.04 2.46-1.93 2.46c-.22 0-.33-.11-.33-.29c0-.4.64-1 .64-2.13c0-.95-.58-1.55-1.53-1.55c-2.04 0-4.36 2.41-4.36 6.58c0 2.46 1.22 4.24 3.19 4.24c1.71 0 3.18-1.22 4.03-2.96c.08-.15.15-.22.23-.22c.12 0 .23.1.23.33c0 1.01-1.81 4.12-4.94 4.12Z"/>
-                        </svg>
-                    </div>
-                    <!-- 5. CapCut -->
-                    <div class="item-herramienta" title="CapCut">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="3.6rem" height="3.6rem" viewBox="0 0 512 512">
-                            <path d="M0 0h512v512H0z" fill="none"/>
-                            <path fill="currentColor" d="M512 138.4V58.5l-96 50.4v-3c0-31.8-22.8-51-55.8-51H55.8C21 54.9 0 74.1 0 106v80.4L134.4 256L0 326.2v80.4C0 437.8 21 457 55.8 457h304.3c33 0 55.8-19.2 55.8-50.4v-4.2l96 51v-81L288.7 256zM211.3 295.6l165.1 86.5H45.6zM375.2 130l-163.9 85.8L45.6 130z"/>
-                        </svg>
-                    </div>
-                    <!-- 6. Microsoft -->
-                    <div class="item-herramienta" title="Microsoft Office">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="3.6rem" height="3.6rem" viewBox="0 0 24 24" role="img" aria-label="Microsoft">
-                            <path fill="currentColor" d="M0 0v11.408h11.408V0zm12.594 0v11.408H24V0zM0 12.594V24h11.408V12.594zm12.594 0V24H24V12.594z"/>
-                        </svg>
-                    </div>
-                    <!-- 7. Google Workspace -->
-                    <div class="item-herramienta" title="Google Workspace">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" alt="Google">
-                    </div>
-                    <!-- 8. Claude AI -->
-                    <div class="item-herramienta" title="Claude AI">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="3.6rem" height="3.6rem" viewBox="0 0 24 24" role="img" aria-label="Claude AI">
-                            <path fill="currentColor" d="m4.714 15.956l4.718-2.648l.079-.23l-.08-.128h-.23l-.79-.048l-2.695-.073l-2.337-.097l-2.265-.122l-.57-.121l-.535-.704l.055-.353l.48-.321l.685.06l1.518.104l2.277.157l1.651.098l2.447.255h.389l.054-.158l-.133-.097l-.103-.098l-2.356-1.596l-2.55-1.688l-1.336-.972l-.722-.491L2 6.223l-.158-1.008l.656-.722l.88.06l.224.061l.893.686l1.906 1.476l2.49 1.833l.364.304l.146-.104l.018-.072l-.164-.274l-1.354-2.446l-1.445-2.49l-.644-1.032l-.17-.619a3 3 0 0 1-.103-.729L6.287.133L6.7 0l.995.134l.42.364l.619 1.415L9.735 4.14l1.555 3.03l.455.898l.243.832l.09.255h.159V9.01l.127-1.706l.237-2.095l.23-2.695l.08-.76l.376-.91l.747-.492l.583.28l.48.685l-.067.444l-.286 1.851l-.558 2.903l-.365 1.942h.213l.243-.242l.983-1.306l1.652-2.064l.728-.82l.85-.904l.547-.431h1.032l.759 1.129l-.34 1.166l-1.063 1.347l-.88 1.142l-1.263 1.7l-.79 1.36l.074.11l.188-.02l2.853-.606l1.542-.28l1.84-.315l.832.388l.09.395l-.327.807l-1.967.486l-2.307.462l-3.436.813l-.043.03l.049.061l1.548.146l.662.036h1.62l3.018.225l.79.522l.473.638l-.08.485l-1.213.62l-1.64-.389l-3.825-.91l-1.31-.329h-.183v.11l1.093 1.068l2.003 1.81l2.508 2.33l.127.578l-.321.455l-.34-.049l-2.204-1.657l-.85-.747l-1.925-1.62h-.127v.17l.443.649l2.343 3.521l.122 1.08l-.17.353l-.607.213l-.668-.122l-1.372-1.924l-1.415-2.168l-1.141-1.943l-.14.08l-.674 7.254l-.316.37l-.728.28l-.607-.461l-.322-.747l.322-1.476l.388-1.924l.316-1.53l.285-1.9l.17-.632l-.012-.042l-.14.018l-1.432 1.967l-2.18 2.945l-1.724 1.845l-.413.164l-.716-.37l.066-.662l.401-.589l2.386-3.036l1.439-1.882l.929-1.086l-.006-.158h-.055L4.138 18.56l-1.13.146l-.485-.456l.06-.746l.231-.243l1.907-1.312Z"/>
-                        </svg>
-                    </div>
-                    <!-- 9. DJI -->
-                    <div class="item-herramienta" title="DJI & Captura Audiovisual">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="3.6rem" height="3.6rem" viewBox="0 0 24 24" role="img" aria-label="DJI">
-                            <path fill="currentColor" d="M19.2 7.8a717 717 0 0 0-1.232 4.63c-.202.772-.401 1.544-.634 2.308c-.226.743-.504 1.535-.91 2.21c-.422.703-.969 1.253-1.726 1.604q-.451.206-.939.306q-.691.136-1.394.165c-1.163.065-3.628.056-4.79.056l.713-2.64c.539 0 1.078.002 1.617-.013c.52-.014 1.092-.042 1.605-.163c.56-.133.984-.36 1.355-.817c.337-.416.564-.935.75-1.424c.34-.893.688-2.173.934-3.093c.277-1.041.544-2.085.812-3.129zm4.8 0l-2.072 7.68h-3.84l2.073-7.68ZM11.339 4.92h3.84q-.603 2.25-1.212 4.496c-.283 1.044-.565 2.088-.872 3.124c-.135.452-.269.903-.445 1.342c-.141.352-.3.666-.591.93a1.9 1.9 0 0 1-.734.405c-.356.112-.717.154-1.085.184c-.53.043-1.06.054-1.591.063q-2.987.03-5.974-.001a21 21 0 0 1-.954-.034a5 5 0 0 1-.632-.07a2 2 0 0 1-.412-.119c-.44-.192-.664-.575-.677-1.043q0-.396.093-.78c.076-.367.171-.728.265-1.09c.179-.691.506-1.966.762-2.638c.2-.526.464-1.05.966-1.382c.28-.186.576-.285.901-.35c.241-.05.483-.075.728-.093c.41-.03.82-.04 1.23-.047q.873-.013 1.748-.015L8.148 7.8h1.454l-.518 1.92c-.864 0-1.728-.002-2.593.003c-.252.001-.504 0-.756.016a1 1 0 0 0-.264.042c-.113.04-.17.11-.22.213c-.073.15-.115.31-.162.468a85 85 0 0 0-.503 1.857q-.054.21-.1.42q-.034.148-.05.298c-.01.11-.014.242.053.345c.068.103.182.127.29.143c.12.018.241.021.363.025q.298.008.597.008q.816.004 1.633 0c.25-.002.501-.004.752-.014c.173-.007.343-.013.513-.054c.13-.031.23-.08.318-.186q.084-.107.133-.235c.088-.209.15-.425.213-.641c.245-.83.466-1.665.692-2.499l.675-2.503l.67-2.505h3.84z"/>
-                        </svg>
-                    </div>
-                    <!-- 10. Diseño Web -->
-                    <div class="item-herramienta" title="Diseño Web, HTML & CSS">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="3.6rem" height="3.6rem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <polyline points="16 18 22 12 16 6"></polyline>
-                            <polyline points="8 6 2 12 8 18"></polyline>
-                        </svg>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Sección: Proyectos Destacados -->
-        <section class="proyectos-apple seccion-separada revelar-scroll" id="proyectos">
-            <div class="contenedor">
-                <h2>Proyectos Destacados</h2>
-
-                <div class="bento-grid-proyectos">
-                    <!-- Tarjeta 1: Identidad de Marca & Contenidos -->
-                    <article class="tarjeta-proyecto-apple revelar-bento">
-                        <div class="imagen-proyecto-apple">
-                            <img src="images/hero.jpg" alt="Producción Audiovisual e Identidad de Marca" loading="lazy">
-                        </div>
-                        <div class="info-proyecto-apple">
-                            <span class="categoria-proyecto">Identidad de Marca & Contenidos</span>
-                            <h3>Diseño Visual & Producción Digital</h3>
-                            <p>Desarrollo de logotipos, sistemas de empaque y campañas de contenido audiovisual estructuradas para conectar emocionalmente con tu audiencia y posicionar tu marca en plataformas digitales.</p>
-                            <a href="portafolio.html" class="enlace-proyecto-apple">
-                                Explorar proyecto 
-                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- Tarjeta 2: Diagnóstico y Planeación Estratégica -->
-                    <article class="tarjeta-proyecto-apple revelar-bento">
-                        <div class="imagen-proyecto-apple">
-                            <picture><source srcset="images/webfondo.webp" type="image/webp"><img src="images/webfondo.jpg" alt="Diagnóstico y Estrategia Comercial" width="1280" height="720" loading="lazy"></picture>
-                        </div>
-                        <div class="info-proyecto-apple">
-                            <span class="categoria-proyecto">Diagnóstico y Planeación Estratégica</span>
-                            <h3>Análisis Comercial 360° & Táctica</h3>
-                            <p>Auditoría profunda de tus procesos de venta y presencia online. Diseño de planes de acción mensuales enfocados en optimizar la rentabilidad, la retención de clientes y la logística operativa.</p>
-                            <a href="portafolio.html" class="enlace-proyecto-apple">
-                                Explorar proyecto 
-                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-                            </a>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="callout-portafolio">
-                    <p>¿Buscas ver el desglose completo de trabajos y mediakit?</p>
-                    <a href="portafolio.html" class="boton-apple">ver portafolio completo</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Sección Servicios -->
-        <section id="servicios" class="servicios-apple seccion-separada">
-            <div class="contenedor">
-                <h2>Servicios</h2>
-                
-                <div class="bento-grid-servicios">
-                    <!-- Servicio 1 -->
-                    <article class="tarjeta-bento revelar-bento">
-                        <div class="iconos-bento">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
-                                <path d="M21 21l-6 -6" />
-                            </svg>
-                        </div>
-                        <h3>Diagnóstico Estratégico</h3>
-                        <p>Analizo a fondo tu marca e identifico áreas de oportunidad, evaluando la dispersión del control en tus procesos comerciales y digitales para impulsar tu crecimiento.</p>
-                    </article>
-
-                    <!-- Servicio 2 -->
-                    <article class="tarjeta-bento revelar-bento">
-                        <div class="iconos-bento">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M7 15h10v4a2 2 0 0 1 -2 2h-6a2 2 0 0 1 -2 -2v-4z" />
-                                <path d="M12 9a6 6 0 0 0 -6 -6h-3v2a6 6 0 0 0 6 6h3" />
-                                <path d="M12 11a6 6 0 0 1 6 -6h3v1a6 6 0 0 1 -6 6h-3" />
-                                <path d="M12 15l0 -6" />
-                            </svg>
-                        </div>
-                        <h3>Planeación Estratégica</h3>
-                        <p>Diseño estrategias personalizadas a mediano y largo plazo. Estructuro planes tácticos mensuales orientados a objetivos medibles que impulsan el posicionamiento y la rentabilidad.</p>
-                    </article>
-
-                    <!-- Servicio 3 -->
-                    <article class="tarjeta-bento revelar-bento">
-                        <div class="iconos-bento">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M15 10l4.553 -2.276a1 1 0 0 1 1.447 .894v6.764a1 1 0 0 1 -1.447 .894l-4.553 -2.276v-4z" />
-                                <path d="M3 6m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z" />
-                            </svg>
-                        </div>
-                        <h3>Creación de Contenido</h3>
-                        <p>Desarrollo producción de foto y video de alto impacto, campañas creativas y layouts dinámicos optimizados para conectar con tu audiencia en plataformas digitales.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Sección Testimonios (Estilo Prueba Social / Reviews) -->
-        <section id="testimonios" class="testimonios-apple revelar-scroll">
-            <div class="contenedor">
-                <p class="subtitulo-seccion">Lo que dicen de nuestro trabajo</p>
-                
-                <div class="bento-grid-testimonios">
-                    <!-- Testimonio 1 -->
-                    <div class="tarjeta-testimonio revelar-bento">
-                        <div class="testimonio-header">
-                            <div class="avatar-iniciales">UD</div>
-                            <div class="valoracion">
-                                <span>★★★★★</span>
-                            </div>
-                        </div>
-                        <p class="cita">"Raúl aportó una visión estratégica impecable en el desarrollo de nuestras campañas digitales y el diseño del tríptico informativo. Su enfoque ordenado y creativo multiplicó el impacto de nuestro mensaje."</p>
-                        <div class="autor-info">
-                            <strong>Mi Último Deseo A.C.</strong>
-                            <span>Colaboración Institucional</span>
-                        </div>
-                    </div>
-
-                    <!-- Testimonio 2 -->
-                    <div class="tarjeta-testimonio revelar-bento">
-                        <div class="testimonio-header">
-                            <div class="avatar-iniciales">UDG</div>
-                            <div class="valoracion">
-                                <span>★★★★★</span>
-                            </div>
-                        </div>
-                        <p class="cita">"Excelente capacidad para estructurar maquetas comerciales y ejecutar proyectos de diseño desde cero. Su atención al detalle en la logística de empaque y desarrollo de producto es excepcional."</p>
-                        <div class="autor-info">
-                            <strong>Gestión de Diseño UdeG</strong>
-                            <span>Coordinación de Proyecto</span>
-                        </div>
-                    </div>
-
-                    <!-- Testimonio 3 -->
-                    <div class="tarjeta-testimonio revelar-bento">
-                        <div class="testimonio-header">
-                            <div class="avatar-iniciales">MC</div>
-                            <div class="valoracion">
-                                <span>★★★★★</span>
-                            </div>
-                        </div>
-                        <p class="cita">"Destaca por sus diagnósticos de marca 360 grados profundamente analíticos. Logró alinear nuestra identidad digital con la experiencia física en el punto de venta de forma muy rentable."</p>
-                        <div class="autor-info">
-                            <strong>Consultoría de Marca Local</strong>
-                            <span>Liderazgo Comercial</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Formulario de Contacto -->
-        <section id="contacto" class="contacto-apple revelar-scroll">
-            <div class="grid-contacto-apple contenedor">
-                <div class="contacto-info">
-                    <h2>¡Agendemos una plática!</h2>
-                    <p>Cuéntame sobre las necesidades de tu marca o negocio. Analicemos juntos cómo optimizar tu estrategia comercial y digital.</p>
-                </div>
-
-                <form class="form-apple" id="form-contacto">
-                    <input type="hidden" name="access_key" value="c5199a31-2568-4978-be46-f0791913d778">
-                    <input type="hidden" name="subject" value="Nuevo mensaje desde byResa.com">
-                    <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
-
-                    <div class="contecampos-apple">
-                        <div class="campo-apple">
-                            <label for="nombre">Nombre</label>
-                            <input class="inputext-apple" id="nombre" name="nombre" type="text" placeholder="Tu Nombre" required>
-                        </div>
-
-                        <div class="campo-apple">
-                            <label for="telefono">Teléfono</label>
-                            <input class="inputext-apple" id="telefono" name="telefono" type="tel" placeholder="Tu Teléfono">
-                        </div>
-
-                        <div class="campo-apple">
-                            <label for="correo">Correo</label>
-                            <input class="inputext-apple" id="correo" name="correo" type="email" placeholder="Tu Correo" required>
-                        </div>
-
-                        <div class="campo-apple">
-                            <label for="mensaje">Mensaje</label>
-                            <textarea class="inputext-apple" id="mensaje" name="mensaje" placeholder="Platícame acerca de tu necesidad" required></textarea>
-                        </div>
-                    </div>
-
-                    <div class="alide flex" style="flex-direction: column; align-items: flex-end; gap: 1rem;">
-                        <input class="boton-apple w100" type="submit" id="btn-enviar" value="¡Enviar!">
-                        <div id="mensaje-respuesta" style="display: none; font-size: 1.5rem; font-weight: 600;"></div>
-                    </div>
-                </form>
-            </div>
-        </section>
-
-        <!-- Sección de Enlaces y Redes -->
-        <section id="contenido" class="redes-apple seccion-separada">
-            <div class="contenedor grid-redes-apple">
-                <a href="https://www.youtube.com/@byresa" target="_blank" rel="noopener noreferrer" class="enlace-red-apple">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"></path>
-                        <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"></polygon>
-                    </svg>
-                    <span>byresa.</span>
-                </a>
-
-                <a href="https://www.instagram.com/rauledsalgado/" target="_blank" rel="noopener noreferrer" class="enlace-red-apple">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                    </svg>
-                    <span>@rauledsalgado</span>
-                </a>
-
-                <a href="mailto:rauleduardosalgadoalvarez@gmail.com" class="enlace-red-apple">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                        <polyline points="22,6 12,13 2,6"></polyline>
-                    </svg>
-                    <span>Correo</span>
-                </a>
-            </div>
-        </section>
-    </main>
-
-    <!-- Pie de Página Fino -->
-    <footer class="footer-apple contenedor">
-        <p>Todos los derechos reservados. Raúl Salgado.</p>
-    </footer>
-
-    <!-- JavaScript Principal -->
-    <script src="js/main.js?v=9.1"></script>
-
-    <!-- Script para Observador de Scroll -->
-    <script>
-        const opciones = {
-            threshold: 0.15,
-            rootMargin: "0px 0px -80px 0px"
-        };
-
-        const observador = new IntersectionObserver((entradas, observador) => {
-            entradas.forEach(entrada => {
-                if (entrada.isIntersecting) {
-                    setTimeout(() => {
-                        entrada.target.classList.add('activo');
-                    }, 300);
-                    observador.unobserve(entrada.target);
-                }
-            });
-        }, opciones);
-
-        document.querySelectorAll('.revelar-scroll, .revelar-bento').forEach(elemento => {
-            observador.observe(elemento);
-        });
-    </script>
-
-    <!-- Botón Flotante de Modo Oscuro -->
-    <button id="btn-dark-mode" class="btn-dark-mode" type="button" aria-label="Alternar modo oscuro">
-        <!-- Icono Luna (Modo Claro) -->
-        <svg id="svg-luna" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: block;">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-        </svg>
-        <!-- Icono Sol (Modo Oscuro) -->
-        <svg id="svg-sol" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
-            <circle cx="12" cy="12" r="5"></circle>
-            <line x1="12" y1="1" x2="12" y2="3"></line>
-            <line x1="12" y1="21" x2="12" y2="23"></line>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-            <line x1="1" y1="12" x2="3" y2="12"></line>
-            <line x1="21" y1="12" x2="23" y2="12"></line>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-        </svg>
-    </button>
+<script src="js/main.js?v=10.0"></script>
 </body>
-
 </html>

@@ -5,301 +5,145 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Media Kit | byResa.</title>
-    <meta name="description" content="Media Kit de Raúl Salgado: comunidad en TikTok, Instagram, X, YouTube y Twitch, métricas por red y formatos de colaboración.">
+    <meta name="description" content="Media Kit de Raúl Salgado: comunidad en TikTok, Instagram, X, YouTube y Twitch y métricas por red.">
     
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Text&display=swap" rel="stylesheet">
-    <!-- Versionado para romper caché -->
-    <link rel="stylesheet" href="css/style.css?v=9.1">
+    <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@300..700&family=Gloock&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=10.0">
     <link rel="icon" href="images/favicon.png?v=3" type="image/png">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://resanews.github.io/byresa/mediakit.html">
     <meta property="og:title" content="Media Kit | byResa.">
-    <meta property="og:description" content="Media Kit de Raúl Salgado: audiencia, redes y formatos de colaboración.">
+    <meta property="og:description" content="Media Kit de Raúl Salgado: comunidad y métricas por red social.">
     <meta property="og:image" content="https://resanews.github.io/byresa/images/hero.jpg">
 </head>
 
-<body>
-    <!-- Encabezado -->
-    <header class="barra-superior">
-        <div class="nav-container contenedor">
-            <a href="index.html#inicio" class="titulo" style="text-decoration: none;">
-                <span>by</span>Resa.
-            </a>
-            <nav class="navprincipal">
-                <a href="index.html#sobre-mi">Sobre Mi</a>
-                <a href="index.html#servicios">Servicios</a>
-                <a href="portafolio.html">Portafolio</a>
-                <a href="mediakit.html" class="activo">Media Kit</a>
-                <a href="index.html#contacto">Contacto</a>
-            </nav>
-        </div>
-    </header>
+<body class="v2">
+<nav class="nav" aria-label="Principal">
+  <a href="index.html#inicio" class="nav__logo" aria-label="byResa. inicio"><small>by</small>Resa.</a>
+  <div class="nav__links">
+    <a href="index.html#trabajo">Trabajo</a><a href="index.html#servicios">Servicios</a><a href="index.html#sobre-mi">Sobre mí</a><a href="portafolio.html">Portafolio</a><a href="mediakit.html" aria-current="page">Media kit</a>
+  </div>
+  <button class="nav__tema" id="btn-dark-mode" type="button" aria-label="Alternar modo oscuro">
+    <svg class="icono-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    <svg class="icono-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></svg>
+  </button>
+  <a href="index.html#contacto" class="nav__btn">Hablemos</a>
+</nav>
 
-    <main style="padding-top: 12rem; padding-bottom: 5rem;">
-        <section class="contenedor">
-            
-            <!-- Contenedor Principal (Apple Bento) -->
-            <div class="mk-panel-maestro revelar-scroll">
-                
-                <!-- Cabecera de Perfil -->
-                <div class="mk-perfil-header">
-                    <picture><source srcset="images/raul-perfil.webp" type="image/webp"><img src="images/raul-perfil.jpg" alt="Raúl Salgado" class="mk-avatar" width="900" height="1199"></picture>
-                    <div class="mk-perfil-datos">
-                        <h1>By Resa.</h1>
-                        <div class="mk-tags-texto">
-                            <span>MARKETING & ESTRATEGIA</span>
-                            <span>VLOGS & LIFESTYLE</span>
-                        </div>
-                    </div>
-                </div>
+<main>
+<section class="pagina-hero">
+  <div class="contenedor">
+    <div class="mk2-perfil revelar visible">
+      <div class="mk2-perfil__foto"><picture><source srcset="images/raul-perfil.webp" type="image/webp"><img src="images/raul-perfil.jpg" alt="Fotografía de Raúl Salgado" width="900" height="1199"></picture></div>
+      <div>
+        <span class="eyebrow">Media kit</span>
+        <h1 class="hero__titulo pagina-hero__titulo"><span class="linea"><span>byResa. en <span class="serif">números</span>.</span></span></h1>
+        <div class="mk2-tags"><span>Marketing &amp; estrategia</span><span>Vlogs &amp; lifestyle</span><span>Guadalajara, Jalisco</span></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-                <div class="mk-divisor"></div>
+<section class="seccion" style="padding-top:2rem" aria-labelledby="t-comunidad">
+  <div class="contenedor mk2-comunidad">
+    <article class="mk2-total revelar">
+      <span class="eyebrow" id="t-comunidad">Comunidad total</span>
+      <div class="mk2-total__num"><em>+</em><span data-contar="3663">0</span></div>
+      <p>Seguidores sumados en cinco plataformas.</p>
+      <div class="mk2-barra" role="img" aria-label="Distribución de seguidores: Twitch 1,764; YouTube 966; X 436; Instagram 364; TikTok 133."><span class="mk2-barra__seg mk2-c1" style="--ancho:48.2%" title="Twitch: 1,764"></span><span class="mk2-barra__seg mk2-c2" style="--ancho:26.4%" title="YouTube: 966"></span><span class="mk2-barra__seg mk2-c3" style="--ancho:11.9%" title="X: 436"></span><span class="mk2-barra__seg mk2-c4" style="--ancho:9.9%" title="Instagram: 364"></span><span class="mk2-barra__seg mk2-c5" style="--ancho:3.6%" title="TikTok: 133"></span></div>
+      <ul class="mk2-leyenda"><li><i class="mk2-c1" aria-hidden="true"></i><span>Twitch</span><b>1,764</b><small>48%</small></li><li><i class="mk2-c2" aria-hidden="true"></i><span>YouTube</span><b>966</b><small>26%</small></li><li><i class="mk2-c3" aria-hidden="true"></i><span>X</span><b>436</b><small>12%</small></li><li><i class="mk2-c4" aria-hidden="true"></i><span>Instagram</span><b>364</b><small>10%</small></li><li><i class="mk2-c5" aria-hidden="true"></i><span>TikTok</span><b>133</b><small>4%</small></li></ul>
+    </article>
+    <article class="mk2-sobre revelar" data-retraso="1">
+      <span class="eyebrow">Sobre mí</span>
+      <p class="mk2-sobre__frase">Fusiono la estrategia de marketing con la creación de contenido digital y la producción audiovisual.</p>
+      <p>¡Hola! Soy Raúl Salgado. En <strong>TikTok e Instagram</strong> me enfoco en formatos cortos, estilo de vida y tecnología. En <strong>YouTube</strong> subo vlogs y reseñas técnicas.</p>
+      <a href="index.html#contacto" class="btn btn--solido">Hablemos de una colaboración <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </article>
+  </div>
+</section>
 
-                <!-- Sección Comunidad y Sobre Mí -->
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem;">
-                    <div class="mk-seccion-info">
-                    <h4 class="mk-titulo-seccion">COMUNIDAD TOTAL</h4>
-                    <h2 class="mk-cifra-total">+3,645</h2>
-                </div>
-
-                    <div class="mk-seccion-info">
-                        <h4 class="mk-titulo-seccion">SOBRE MÍ</h4>
-                        <p>¡Hola! Soy Raúl Salgado. He estado fusionando la estrategia de marketing con la creación de contenido digital y producción audiovisual.</p>
-                        <p>En <strong>TikTok e Instagram</strong> me enfoco en formatos cortos, estilo de vida y tecnología. En <strong>YouTube</strong> subo vlogs y reseñas técnicas.</p>
-                    </div>
-                </div>
-
-                <div class="mk-divisor"></div>
-
-              <!-- Interfaz Dinámica (Formato Riimo/Beacons) -->
-                <div class="mk-interfaz-dinamica">
-                    
-                   <!-- Barra Superior de Pestañas (Tabs) -->
-                    <div class="mk-tabs-superior">
-                        <button class="mk-tab-btn activo" data-target="stats-tt">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
-                            TikTok
-                        </button>
-                        <button class="mk-tab-btn" data-target="stats-x">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-                            X (Twitter)
-                        </button>
-                        <button class="mk-tab-btn" data-target="stats-ig">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-                            Instagram
-                        </button>
-                        <button class="mk-tab-btn" data-target="stats-yt">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                            YouTube
-                        </button>
-                        <button class="mk-tab-btn" data-target="stats-tw">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg>
-                            Twitch
-                        </button>
-                    </div>
-
-                    <!-- Contenedor de Paneles (El Tablero de Datos) -->
-                    <div class="mk-paneles-contenedor">
-                        
-                        <!-- PANEL TIKTOK -->
-                        <div id="stats-tt" class="mk-panel-stats activo">
-                            <div class="mk-platform-header">
-                                <div class="mk-ph-izq">
-                                    <h2>TikTok</h2>
-                                    <p>@RAULEDSALGADO</p>
-                                </div>
-                                <a href="https://www.tiktok.com/@rauledsalgado" target="_blank" class="mk-link-red" data-red="tiktok" aria-label="Visitar TikTok">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
-                                </a>
-                            </div>
-
-                            <h3 class="mk-summary-title">Resumen</h3>
-                            
-                            <div class="mk-grid-dashboard">
-                                <div class="mk-stat-card">
-                                    <div class="mk-stat-top"><span class="mk-stat-label"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg>FOLLOWERS</span></div>
-                                    <p class="mk-stat-value">114</p>
-                                </div>
-                                <div class="mk-stat-card">
-                                    <div class="mk-stat-top"><span class="mk-stat-label"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>TOTAL VIEWS</span></div>
-                                    <p class="mk-stat-value">2.6K</p>
-                                </div>
-                                <div class="mk-stat-card">
-                                    <div class="mk-stat-top"><span class="mk-stat-label"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>LIKES</span></div>
-                                    <p class="mk-stat-value">125</p>
-                                </div>
-                                <div class="mk-stat-card">
-                                    <div class="mk-stat-top"><span class="mk-stat-label"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>COMMENTS</span></div>
-                                    <p class="mk-stat-value">4</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- PANEL X (TWITTER) -->
-                        <div id="stats-x" class="mk-panel-stats">
-                            <div class="mk-platform-header">
-                                <div class="mk-ph-izq">
-                                    <h2>Twitter / X</h2>
-                                    <p>@RESAMOKAS</p>
-                                </div>
-                                <a href="https://x.com/RESAMOKAS" target="_blank" class="mk-link-red" data-red="x" aria-label="Visitar X">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-                                </a>
-                            </div>
-                            <h3 class="mk-summary-title">Resumen</h3>
-                            <div class="mk-grid-dashboard">
-                                <div class="mk-stat-card">
-                                    <div class="mk-stat-top"><span class="mk-stat-label"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg>FOLLOWERS</span></div>
-                                    <p class="mk-stat-value">436</p>
-                                </div>
-                                <div class="mk-stat-card">
-                                    <div class="mk-stat-top"><span class="mk-stat-label"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg>TOTAL TWEETS</span></div>
-                                    <p class="mk-stat-value">5.6k</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- PANEL INSTAGRAM -->
-                        <div id="stats-ig" class="mk-panel-stats">
-                            <div class="mk-platform-header">
-                                <div class="mk-ph-izq">
-                                    <h2>Instagram</h2>
-                                    <p>@RAULEDSALGADO</p>
-                                </div>
-                                <a href="https://www.instagram.com/rauledsalgado/" target="_blank" class="mk-link-red" data-red="instagram" aria-label="Visitar Instagram">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-                                </a>
-                            </div>
-                            <h3 class="mk-summary-title">Resumen</h3>
-                            <div class="mk-grid-dashboard">
-                                <div class="mk-stat-card">
-                                    <div class="mk-stat-top"><span class="mk-stat-label"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg>FOLLOWERS</span></div>
-                                    <p class="mk-stat-value">365</p>
-                                </div>
-                                <div class="mk-stat-card">
-                                    <div class="mk-stat-top"><span class="mk-stat-label"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>PROFILE VISITS</span></div>
-                                    <p class="mk-stat-value">642</p>
-                                </div>
-                                <div class="mk-stat-card">
-                                    <div class="mk-stat-top"><span class="mk-stat-label"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>REELS REACH</span></div>
-                                    <p class="mk-stat-value">4.3k</p>
-                                </div>
-                                <div class="mk-stat-card">
-                                    <div class="mk-stat-top"><span class="mk-stat-label"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>STORIES REACH</span></div>
-                                    <p class="mk-stat-value">8k</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- PANEL YOUTUBE -->
-                        <div id="stats-yt" class="mk-panel-stats">
-                            <div class="mk-platform-header">
-                                <div class="mk-ph-izq">
-                                    <h2>YouTube</h2>
-                                    <p>@RESAMOKAS / @BYRESA</p>
-                                </div>
-                                <a href="https://www.youtube.com/@RESAMOKAS" target="_blank" class="mk-link-red" data-red="youtube" aria-label="Visitar YouTube">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                                </a>
-                            </div>
-                            <h3 class="mk-summary-title">Resumen</h3>
-                            <div class="mk-grid-dashboard">
-                                <div class="mk-stat-card"><div class="mk-stat-top"><span class="mk-stat-label"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg>SUBSCRIBERS</span></div><p class="mk-stat-value">966</p></div>
-                                <div class="mk-stat-card"><div class="mk-stat-top"><span class="mk-stat-label"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>TOTAL VIEWS</span></div><p class="mk-stat-value">59.5k</p></div>
-                            </div>
-                        </div>
-
-                        <!-- PANEL TWITCH -->
-                        <div id="stats-tw" class="mk-panel-stats">
-                            <div class="mk-platform-header">
-                                <div class="mk-ph-izq">
-                                    <h2>Twitch</h2>
-                                    <p>@RESAMOKAS</p>
-                                </div>
-                                <a href="https://www.twitch.tv/resamokas" target="_blank" class="mk-link-red" data-red="twitch" aria-label="Visitar Twitch">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg>
-                                </a>
-                            </div>
-                            <h3 class="mk-summary-title">Resumen</h3>
-                            <div class="mk-grid-dashboard">
-                                <div class="mk-stat-card"><div class="mk-stat-top"><span class="mk-stat-label"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg>FOLLOWERS</span></div><p class="mk-stat-value">1764</p></div>
-                                <div class="mk-stat-card"><div class="mk-stat-top"><span class="mk-stat-label"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>WATCH TIME (MIN)</span></div><p class="mk-stat-value">739.4k</p></div>
-                                <div class="mk-stat-card"><div class="mk-stat-top"><span class="mk-stat-label"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg>UNIQUE VIEWERS</span></div><p class="mk-stat-value">13.5k</p></div>
-                                <div class="mk-stat-card"><div class="mk-stat-top"><span class="mk-stat-label"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>AVG VIEWERS</span></div><p class="mk-stat-value">6.9</p></div>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-
+<section class="seccion" style="padding-top:0" aria-labelledby="t-redes">
+  <div class="contenedor">
+    <div class="seccion__cabecera revelar">
+      <div><span class="eyebrow">Métricas por red</span><h2 class="seccion__titulo" id="t-redes">Cada plataforma, <span class="serif acento">su formato</span>.</h2></div>
+      <p class="seccion__texto">Selecciona una red para ver sus métricas.</p>
+    </div>
+    <div class="mk2-redes revelar">
+      <div class="mk2-tabs" role="tablist" aria-label="Redes sociales"><button class="mk2-tab activa" type="button" role="tab" id="tab-tiktok" aria-controls="panel-tiktok" aria-selected="true">TikTok</button><button class="mk2-tab" type="button" role="tab" id="tab-x" aria-controls="panel-x" aria-selected="false" tabindex="-1">X</button><button class="mk2-tab" type="button" role="tab" id="tab-instagram" aria-controls="panel-instagram" aria-selected="false" tabindex="-1">Instagram</button><button class="mk2-tab" type="button" role="tab" id="tab-youtube" aria-controls="panel-youtube" aria-selected="false" tabindex="-1">YouTube</button><button class="mk2-tab" type="button" role="tab" id="tab-twitch" aria-controls="panel-twitch" aria-selected="false" tabindex="-1">Twitch</button></div>
+        <div class="mk2-panel activo" role="tabpanel" id="panel-tiktok" aria-labelledby="tab-tiktok">
+          <div class="mk2-panel__datos">
+            <div class="mk2-panel__cab">
+              <div><h3>TikTok</h3><p>@rauledsalgado · Formatos cortos, estilo de vida y tecnología.</p></div>
+              <a class="btn" href="https://www.tiktok.com/@rauledsalgado" target="_blank" rel="noopener noreferrer">Ver perfil <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             </div>
-        </section>
-    </main>
+            <div class="mk2-stats"><div class="mk2-stat"><small>Seguidores</small><b>133</b></div><div class="mk2-stat"><small>Vistas totales</small><b>2.6K</b></div><div class="mk2-stat"><small>Me gusta</small><b>125</b></div><div class="mk2-stat"><small>Comentarios</small><b>4</b></div></div>
+          </div>
+          <div class="mk2-vivo" data-embed="https://www.tiktok.com/embed/@rauledsalgado?lang=es" data-titulo="Perfil de TikTok de Raúl Salgado"><div class="mk2-vivo__carga"><span></span>Cargando perfil de TikTok…</div></div>
+        </div>
+        <div class="mk2-panel" role="tabpanel" id="panel-x" aria-labelledby="tab-x" hidden>
+          <div class="mk2-panel__datos">
+            <div class="mk2-panel__cab">
+              <div><h3>X</h3><p>@RESAMOKAS · Conversación y opinión en tiempo real.</p></div>
+              <a class="btn" href="https://x.com/RESAMOKAS" target="_blank" rel="noopener noreferrer">Ver perfil <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+            <div class="mk2-stats"><div class="mk2-stat"><small>Seguidores</small><b>436</b></div><div class="mk2-stat"><small>Publicaciones</small><b>5.6K</b></div></div>
+          </div>
+          <div class="mk2-vivo mk2-vivo--x"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8zm-1.1 18h1.7L6.3 3.9H4.5z"/></svg><b>@RESAMOKAS</b><p>X no permite mostrar perfiles dentro de otros sitios sin iniciar sesión. Mira mis publicaciones directamente en X.</p><a class="btn btn--solido" href="https://x.com/RESAMOKAS" target="_blank" rel="noopener noreferrer">Ver publicaciones <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </div>
+        <div class="mk2-panel" role="tabpanel" id="panel-instagram" aria-labelledby="tab-instagram" hidden>
+          <div class="mk2-panel__datos">
+            <div class="mk2-panel__cab">
+              <div><h3>Instagram</h3><p>@rauledsalgado · Formatos cortos, estilo de vida y tecnología.</p></div>
+              <a class="btn" href="https://www.instagram.com/rauledsalgado/" target="_blank" rel="noopener noreferrer">Ver perfil <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+            <div class="mk2-stats"><div class="mk2-stat"><small>Seguidores</small><b>364</b></div><div class="mk2-stat"><small>Visitas al perfil</small><b>642</b></div><div class="mk2-stat"><small>Alcance de reels</small><b>4.3K</b></div><div class="mk2-stat"><small>Alcance de historias</small><b>8K</b></div></div>
+          </div>
+          <div class="mk2-vivo" data-embed="https://www.instagram.com/rauledsalgado/embed" data-titulo="Perfil de Instagram de Raúl Salgado"><div class="mk2-vivo__carga"><span></span>Cargando perfil de Instagram…</div></div>
+        </div>
+        <div class="mk2-panel" role="tabpanel" id="panel-youtube" aria-labelledby="tab-youtube" hidden>
+          <div class="mk2-panel__datos">
+            <div class="mk2-panel__cab">
+              <div><h3>YouTube</h3><p>@RESAMOKAS · @byresa · Vlogs y reseñas técnicas.</p></div>
+              <a class="btn" href="https://www.youtube.com/@RESAMOKAS" target="_blank" rel="noopener noreferrer">Ver perfil <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+            <div class="mk2-stats"><div class="mk2-stat"><small>Suscriptores</small><b>966</b></div><div class="mk2-stat"><small>Vistas totales</small><b>59.5K</b></div></div>
+          </div>
+          <div class="mk2-vivo" data-embed="https://www.youtube-nocookie.com/embed/videoseries?list=UUZhjqxUjvAyGjW3qrs4OPQg" data-titulo="Perfil de YouTube de Raúl Salgado"><div class="mk2-vivo__carga"><span></span>Cargando perfil de YouTube…</div></div>
+        </div>
+        <div class="mk2-panel" role="tabpanel" id="panel-twitch" aria-labelledby="tab-twitch" hidden>
+          <div class="mk2-panel__datos">
+            <div class="mk2-panel__cab">
+              <div><h3>Twitch</h3><p>@resamokas · Transmisiones en vivo.</p></div>
+              <a class="btn" href="https://www.twitch.tv/resamokas" target="_blank" rel="noopener noreferrer">Ver perfil <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+            <div class="mk2-stats"><div class="mk2-stat"><small>Seguidores</small><b>1,764</b></div><div class="mk2-stat"><small>Minutos vistos</small><b>739.4K</b></div><div class="mk2-stat"><small>Espectadores únicos</small><b>13.5K</b></div><div class="mk2-stat"><small>Promedio de espectadores</small><b>6.9</b></div></div>
+          </div>
+          <div class="mk2-vivo" data-embed="https://player.twitch.tv/?channel=resamokas&muted=true&autoplay=false" data-titulo="Perfil de Twitch de Raúl Salgado"><div class="mk2-vivo__carga"><span></span>Cargando perfil de Twitch…</div></div>
+        </div>
+    </div>
+  </div>
+</section>
+</main>
 
-    <footer class="footer-apple contenedor">
-        <p>Todos los derechos reservados. Raúl Salgado.</p>
-    </footer>
+<footer class="footer">
+  <div class="contenedor">
+    <div class="footer__redes">
+      <a class="red" href="https://www.instagram.com/rauledsalgado/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.03.084c-1.277.06-2.149.264-2.91.563a5.9 5.9 0 0 0-2.124 1.388a5.9 5.9 0 0 0-1.38 2.127C.321 4.926.12 5.8.064 7.076s-.069 1.688-.063 4.947s.021 3.667.083 4.947c.061 1.277.264 2.149.563 2.911c.308.789.72 1.457 1.388 2.123a5.9 5.9 0 0 0 2.129 1.38c.763.295 1.636.496 2.913.552c1.278.056 1.689.069 4.947.063s3.668-.021 4.947-.082c1.28-.06 2.147-.265 2.91-.563a5.9 5.9 0 0 0 2.123-1.388a5.9 5.9 0 0 0 1.38-2.129c.295-.763.496-1.636.551-2.912c.056-1.28.07-1.69.063-4.948c-.006-3.258-.02-3.667-.081-4.947c-.06-1.28-.264-2.148-.564-2.911a5.9 5.9 0 0 0-1.387-2.123a5.9 5.9 0 0 0-2.128-1.38c-.764-.294-1.636-.496-2.914-.55C15.647.009 15.236-.006 11.977 0S8.31.021 7.03.084m.14 21.693c-1.17-.05-1.805-.245-2.228-.408a3.7 3.7 0 0 1-1.382-.895a3.7 3.7 0 0 1-.9-1.378c-.165-.423-.363-1.058-.417-2.228c-.06-1.264-.072-1.644-.08-4.848c-.006-3.204.006-3.583.061-4.848c.05-1.169.246-1.805.408-2.228c.216-.561.477-.96.895-1.382a3.7 3.7 0 0 1 1.379-.9c.423-.165 1.057-.361 2.227-.417c1.265-.06 1.644-.072 4.848-.08c3.203-.006 3.583.006 4.85.062c1.168.05 1.804.244 2.227.408c.56.216.96.475 1.382.895s.681.817.9 1.378c.165.422.362 1.056.417 2.227c.06 1.265.074 1.645.08 4.848c.005 3.203-.006 3.583-.061 4.848c-.051 1.17-.245 1.805-.408 2.23c-.216.56-.477.96-.896 1.38a3.7 3.7 0 0 1-1.378.9c-.422.165-1.058.362-2.226.418c-1.266.06-1.645.072-4.85.079s-3.582-.006-4.848-.06m9.783-16.192a1.44 1.44 0 1 0 1.437-1.442a1.44 1.44 0 0 0-1.437 1.442M5.839 12.012a6.161 6.161 0 1 0 12.323-.024a6.162 6.162 0 0 0-12.323.024M8 12.008A4 4 0 1 1 12.008 16A4 4 0 0 1 8 12.008"/></svg>Instagram</a>
+      <a class="red" href="https://www.tiktok.com/@rauledsalgado" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02c.08 1.53.63 3.09 1.75 4.17c1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97c-.57-.26-1.1-.59-1.62-.93c-.01 2.92.01 5.84-.02 8.75c-.08 1.4-.54 2.79-1.35 3.94c-1.31 1.92-3.58 3.17-5.91 3.21c-1.43.08-2.86-.31-4.08-1.03c-2.02-1.19-3.44-3.37-3.65-5.71c-.02-.5-.03-1-.01-1.49c.18-1.9 1.12-3.72 2.58-4.96c1.66-1.44 3.98-2.13 6.15-1.72c.02 1.48-.04 2.96-.04 4.44c-.99-.32-2.15-.23-3.02.37c-.63.41-1.11 1.04-1.36 1.75c-.21.51-.15 1.07-.14 1.61c.24 1.64 1.82 3.02 3.5 2.87c1.12-.01 2.19-.66 2.77-1.61c.19-.33.4-.67.41-1.06c.1-1.79.06-3.57.07-5.36c.01-4.03-.01-8.05.02-12.07"/></svg>TikTok</a>
+      <a class="red" href="https://x.com/RESAMOKAS" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.234 10.162L22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299l-.929-1.329L3.076 1.56h3.182l5.965 8.532l.929 1.329l7.754 11.09h-3.182z"/></svg>X</a>
+      <a class="red" href="https://www.youtube.com/@RESAMOKAS" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.498 6.186a3.02 3.02 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.02 3.02 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.02 3.02 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.02 3.02 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814M9.545 15.568V8.432L15.818 12z"/></svg>YouTube</a>
+      <a class="red" href="https://www.youtube.com/@byresa" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.498 6.186a3.02 3.02 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.02 3.02 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.02 3.02 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.02 3.02 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814M9.545 15.568V8.432L15.818 12z"/></svg>byresa.</a>
+      <a class="red" href="https://www.twitch.tv/resamokas" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg>Twitch</a>
+    </div>
+    <p class="footer__marca" aria-hidden="true"><small>by</small>Resa.</p>
+    <div class="footer__base"><span>Todos los derechos reservados. Raúl Salgado.</span><span id="reloj-pie">Guadalajara, Jalisco</span></div>
+  </div>
+</footer>
 
-   <!-- Botón Flotante de Modo Oscuro -->
-    <button id="btn-dark-mode" class="btn-dark-mode" type="button" aria-label="Alternar modo oscuro">
-        <!-- Icono Luna (Modo Claro) -->
-        <svg id="svg-luna" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: block;">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-        </svg>
-        <!-- Icono Sol (Modo Oscuro) -->
-        <svg id="svg-sol" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
-            <circle cx="12" cy="12" r="5"></circle>
-            <line x1="12" y1="1" x2="12" y2="3"></line>
-            <line x1="12" y1="21" x2="12" y2="23"></line>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-            <line x1="1" y1="12" x2="3" y2="12"></line>
-            <line x1="21" y1="12" x2="23" y2="12"></line>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-        </svg>
-    </button>
-
-    <!-- JavaScript Principal en minúsculas para GitHub Pages -->
-    <script src="js/main.js?v=9.1"></script>
-
-    <!-- Script de las Pestañas (Tabs) de Redes -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const botones = document.querySelectorAll('.mk-tab-btn');
-            const paneles = document.querySelectorAll('.mk-panel-stats');
-
-            botones.forEach(boton => {
-                boton.addEventListener('click', () => {
-                    botones.forEach(b => b.classList.remove('activo'));
-                    paneles.forEach(p => p.classList.remove('activo'));
-                    boton.classList.add('activo');
-                    const targetID = boton.getAttribute('data-target');
-                    document.getElementById(targetID).classList.add('activo');
-                });
-            });
-        });
-    </script>
-
-    <!-- Script del Intersection Observer (CRÍTICO: Esto hace que aparezca la pantalla) -->
-    <script>
-        const opciones = { threshold: 0.15, rootMargin: "0px 0px -80px 0px" };
-        const observador = new IntersectionObserver((entradas, obs) => {
-            entradas.forEach(entrada => {
-                if (entrada.isIntersecting) {
-                    setTimeout(() => { entrada.target.classList.add('activo'); }, 300);
-                    obs.unobserve(entrada.target);
-                }
-            });
-        }, opciones);
-        
-        document.querySelectorAll('.revelar-scroll, .revelar-bento').forEach(elemento => {
-            observador.observe(elemento);
-        });
-    </script>
+<script src="js/main.js?v=10.0"></script>
 </body>
 </html>
