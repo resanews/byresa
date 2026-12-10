@@ -53,7 +53,7 @@ Guía para Claude al trabajar en este repositorio. Léela antes de cualquier cam
 1. **No dupliques archivos.** Nunca crees `style.css` o `main.js` sueltos en la raíz ni por página. Estilos → `css/style.css`. Scripts → `js/main.js`.
 2. **Rutas relativas y en minúscula:** `css/...`, `js/...`, `images/...`.
 3. **Nombres de imagen nuevos:** minúsculas, sin espacios ni caracteres especiales, con guiones (`proyecto-empaque-01.jpg`). Optimiza el peso (idealmente < 300 KB, usa `loading="lazy"` fuera del hero).
-4. **Cache busting:** las tres páginas usan la misma versión: `css/style.css?v=X` y `js/main.js?v=X` (actual: **v=9.1**). Si cambias `style.css` o `main.js`, sube la versión **en los tres HTML a la vez**.
+4. **Cache busting:** las tres páginas usan la misma versión: `css/style.css?v=X` y `js/main.js?v=X` (actual: **v=10.0**). Si cambias `style.css` o `main.js`, sube la versión **en los tres HTML a la vez**.
 5. **Open Graph:** `og:url` y `og:image` siempre apuntan a `https://resanews.github.io/byresa/...` (el repo `byresabeta` ya no existe).
 6. **Header, nav y footer** se repiten en las tres páginas: si cambias uno, cambia los tres igual.
 7. **Contenido honesto:** testimonios, métricas del media kit, clientes y resultados deben ser reales y aprobados por Raúl. No inventes citas, números ni logos de clientes; si falta un dato, deja un marcador visible (`[PENDIENTE: dato]`) y avísale.
@@ -62,6 +62,8 @@ Guía para Claude al trabajar en este repositorio. Léela antes de cualquier cam
 ## 5. Sistema de diseño (Apple Bento + minimalismo suizo)
 
 - **Tipografía:** `"Stack Sans Text"` (Google Fonts) con fallback del sistema.
+- **Acentos editoriales (v2):** `"Gloock"` (serif gruesa, sin cursiva), solo para palabras de acento (clase `serif`).
+- **Diseño v2 (desde v=10.0):** `index.html` usa `<body class="v2">`; el menú flotante y el footer de las tres páginas van dentro de un `<div class="v2">`. Todos los estilos v2 están en `style.css` limitados a `.v2`, y su JS en la sección 5 de `main.js` (cada bloque revisa que su elemento exista). Portafolio y media kit conservan sus estilos anteriores en el contenido.
 - **Tarjetas:** estilo Bento, `border-radius: 2rem`, sombras suaves, elevación al hover (`transform: translateY(-10px)`).
 - Clases existentes a reutilizar antes de crear nuevas: `seccion-separada`, `revelar-scroll`, `revelar-bento`, `tarjeta-proyecto-apple`, `bento-grid-proyectos`, `bento-grid-servicios`, `footer-apple`, `contenedor`.
 
