@@ -6,12 +6,14 @@
     <title>Raúl Salgado, mercadólogo y creador de contenido | byResa.</title>
     <meta name="description" content="Raúl Salgado, mercadólogo y creador de contenido en Guadalajara. Estrategia, identidad, campañas y sitios web; UGC, video y foto para marcas.">
 
+    <!-- Paso entre páginas: cubre antes del primer pintado (sigue en main.js, sección 5) -->
+    <script>try{if(sessionStorage.getItem('byResa_paso')){sessionStorage.removeItem('byResa_paso');document.documentElement.classList.add('llegando')}}catch(e){}</script>
     <!-- Hojas de estilo, fuentes y favicon -->
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@300..700&family=Gloock&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=11.0">
+    <link rel="stylesheet" href="css/style.css?v=11.1">
     <link rel="icon" href="images/favicon.png?v=3" type="image/png">
 
     <!-- Vista previa al compartir (WhatsApp, redes) -->
@@ -41,10 +43,9 @@
 
 <main class="pf" id="inicio">
 <section class="pf-intro pf-noche" aria-label="Presentación">
-  <div class="pf-orbita" data-orbita aria-hidden="true"><img class="es-vertical" src="images/portafolio/mudac-desayuno.webp" alt="" width="300" height="450"><img class="" src="images/portafolio/video-mar.webp" alt="" width="502" height="282"><img class="es-vertical" src="images/portafolio/resita-papa.webp" alt="" width="300" height="450"><img class="" src="images/portafolio/caso-mitzy-escritorio.webp" alt="" width="502" height="282"><img class="es-vertical" src="images/portafolio/vertical-impuntualidad.webp" alt="" width="300" height="450"><img class="" src="images/portafolio/mudac-logotipo.webp" alt="" width="502" height="282"><img class="" src="images/portafolio/resita-tsunami.webp" alt="" width="502" height="282"><img class="es-vertical" src="images/portafolio/mudac-noche-mexicana.webp" alt="" width="300" height="450"><img class="" src="images/portafolio/caso-byresa.webp" alt="" width="502" height="282"><img class="es-vertical" src="images/portafolio/vertical-sunday.webp" alt="" width="300" height="450"><img class="es-vertical" src="images/portafolio/resita-tiburon.webp" alt="" width="300" height="450"><img class="" src="images/portafolio/video-fortnite-victoria.webp" alt="" width="502" height="282"><img class="es-vertical" src="images/portafolio/mudac-baile.webp" alt="" width="300" height="450"></div>
+  <div class="pf-orbita" data-orbita aria-hidden="true"><img class="es-vertical" src="images/portafolio/vertical-sunday.webp" alt="" width="343" height="458"><img class="" src="images/portafolio/video-mar.webp" alt="" width="1006" height="565"><img class="es-vertical" src="images/portafolio/vertical-impuntualidad.webp" alt="" width="343" height="458"><img class="es-cuadrada" src="images/portafolio/foto-libreria.webp" alt="" width="358" height="358"><img class="es-vertical" src="images/portafolio/ig-biking.webp" alt="" width="343" height="458"><img class="es-cuadrada" src="images/portafolio/foto-letrero.webp" alt="" width="358" height="358"><img class="es-vertical" src="images/portafolio/foto-bebida.webp" alt="" width="343" height="458"><img class="es-cuadrada" src="images/portafolio/foto-concierto.webp" alt="" width="358" height="358"><img class="es-vertical" src="images/portafolio/vertical-ping-pong.webp" alt="" width="430" height="768"><img class="es-cuadrada" src="images/portafolio/foto-libros.webp" alt="" width="358" height="358"><img class="es-vertical" src="images/portafolio/ig-days.webp" alt="" width="343" height="458"><img class="es-cuadrada" src="images/portafolio/foto-arena.webp" alt="" width="343" height="458"><img class="es-vertical" src="images/portafolio/foto-espejo.webp" alt="" width="343" height="458"></div>
   <h1 class="pf-marca" aria-label="byResa. Raúl Salgado, mercadólogo y creador de contenido"><span aria-hidden="true"><small><b>b</b><b>y</b></small><b>R</b><b>e</b><b>s</b><b>a</b><i></i></span></h1>
   <p class="pf-intro__rol">mercadólogo · creador de contenido</p>
-  <div class="pf-intro__ctas"><a class="btn" href="portafolio.html#marketing">Busco un mercadólogo</a><a class="btn" href="portafolio.html#contenido">Busco un creador</a></div>
   <p class="pf-intro__lugar">Guadalajara, Jalisco</p>
   <button class="pf-pausa" type="button" data-pausa aria-pressed="false" aria-label="Pausar animación"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="p2" fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg></button>
 </section>
@@ -71,6 +72,7 @@
       <a class="pf-puerta" href="portafolio.html#marketing"><span class="pf-puerta__img"><img src="images/portafolio/mudac-logotipo.webp" alt="" width="596" height="335" loading="lazy"><img src="images/portafolio/caso-mitzy-escritorio.webp" alt="" width="1200" height="750" loading="lazy"><img src="images/portafolio/mudac-propuesta.webp" alt="" width="596" height="335" loading="lazy"></span><b>Un mercadólogo</b><span>Estrategia, identidad, campañas, redes y sitios web para tu marca. Aquí están mis casos.</span></a>
       <a class="pf-puerta pf-puerta--c" href="portafolio.html#contenido"><span class="pf-puerta__img"><img src="images/portafolio/resita-tiburon.webp" alt="" width="250" height="378" loading="lazy"><img src="images/portafolio/vertical-impuntualidad.webp" alt="" width="343" height="458" loading="lazy"><img src="images/portafolio/vertical-sunday.webp" alt="" width="343" height="458" loading="lazy"></span><b>Un creador</b><span>UGC, video y foto para tu campaña, en tus canales o en los míos. Aquí están mis muestras.</span></a>
     </div>
+    <div class="pf-partida"><a class="btn" href="portafolio.html#marketing">Busco un mercadólogo</a><a class="btn" href="portafolio.html#contenido">Busco un creador</a></div>
   </div>
 </section>
 
@@ -160,6 +162,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=11.0"></script>
+<script src="js/main.js?v=11.1"></script>
 </body>
 </html>

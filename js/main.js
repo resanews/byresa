@@ -374,3 +374,43 @@
     });
   }
 })();
+
+/* --- 5. Paso entre páginas: el punto cubre la pantalla y se encoge en el título --- */
+(() => {
+  const raiz = document.documentElement, quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ruta = (p) => p.replace(/\/$/, '/index.html');
+  const centro = (el) => { const r = el.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
+  const poner = ([x, y]) => { raiz.style.setProperty('--px', x + 'px'); raiz.style.setProperty('--py', y + 'px'); };
+
+  /* Salida */
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href]');
+    if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || a.target || a.hasAttribute('download')) return;
+    if (a.origin !== location.origin || !/(\/|\.html)$/.test(a.pathname) || ruta(a.pathname) === ruta(location.pathname)) return;
+    e.preventDefault();
+    if (raiz.classList.contains('saliendo')) return;
+    poner(centro(a));
+    raiz.classList.remove('llegando', 'llego'); raiz.classList.add('saliendo');
+    setTimeout(() => {
+      try { sessionStorage.setItem('byResa_paso', '1'); } catch (err) { /* sin almacenamiento */ }
+      location.href = a.href;
+    }, quieto ? 0 : 480);
+  });
+  addEventListener('pageshow', (e) => { if (e.persisted) raiz.classList.remove('saliendo', 'llegando', 'llego'); });
+
+  /* Llegada: espera las letras, acomoda la página en su sección y descubre */
+  if (!raiz.classList.contains('llegando')) return;
+  const espera = (ms) => new Promise(r => setTimeout(r, ms));
+  Promise.race([document.fonts ? document.fonts.ready : espera(0), espera(900)]).then(() => {
+    const meta = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (meta) meta.scrollIntoView({ behavior: 'instant' });
+    requestAnimationFrame(() => {
+      const punto = [...document.querySelectorAll('.pf-titular i')].map(centro).find(([x, y]) => x > 0 && x < innerWidth && y > 0 && y < innerHeight);
+      const [x, y] = punto || [innerWidth / 2, innerHeight / 2];
+      poner([x, y]);
+      raiz.style.setProperty('--pr', Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y)) + 'px');
+      raiz.classList.add('llego');
+      setTimeout(() => raiz.classList.remove('llegando', 'llego'), quieto ? 50 : 800);
+    });
+  });
+})();
