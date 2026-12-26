@@ -500,3 +500,14 @@ div.v2 { background: transparent; overflow: visible; }
 /* Intro: solo fotos de Raúl o tomadas por él */
 .v2 .pf-orbita img { box-shadow: 0 0 0 1px rgba(255,255,255,.16), 0 1.4rem 3.4rem -1.4rem rgba(0,0,0,.6); }
 .v2 .pf-orbita img.es-cuadrada { width: clamp(10rem, 12.5vw, 20rem); aspect-ratio: 1; }
+
+/* Paso entre páginas: el punto crece, cubre y se encoge en el punto del título */
+html.saliendo::before, html.llegando::before { content: ""; position: fixed; inset: 0; z-index: 2147483000; background: #5AB0FF; }
+html.saliendo::before { animation: paso-crece .5s cubic-bezier(.7,0,.3,1) both; }
+html.llegando { scroll-behavior: auto; }
+html.llegando::before { animation: paso-seguro 0s 4s forwards; } /* si el JS fallara, se quita solo */
+html.llegando.llego::before { animation: paso-encoge .75s cubic-bezier(.7,0,.2,1) both; }
+@keyframes paso-crece { from { clip-path: circle(0 at var(--px, 50%) var(--py, 50%)); } to { clip-path: circle(150vmax at var(--px, 50%) var(--py, 50%)); } }
+@keyframes paso-encoge { from { clip-path: circle(var(--pr, 150vmax) at var(--px, 50%) var(--py, 50%)); } to { clip-path: circle(0 at var(--px, 50%) var(--py, 50%)); } }
+@keyframes paso-seguro { to { visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { html.saliendo::before { animation: none; } html.llegando.llego::before { animation-duration: .01ms; } }
