@@ -1,186 +1,83 @@
 /* ==========================================================================
-   CONFIGURACIÓN Y EVENTOS PRINCIPALES DE JAVASCRIPT
+   byResa. Todo el JavaScript del sitio. Cada bloque revisa que su elemento
+   exista, así funciona igual en las tres páginas.
    ========================================================================== */
-document.addEventListener('DOMContentLoaded', () => {
 
-    /* --- 1. PANTALLA DE CARGA (PRELOADER) --- */
-    const preloader = document.getElementById('pantalla-carga');
-    if (preloader) {
-        setTimeout(() => {
-            preloader.classList.add('oculto');
-        }, 2000); 
-    }
+/* --- 1. Formulario de contacto (Web3Forms, AJAX) --- */
+(() => {
+  const formContacto = document.getElementById('form-contacto');
+  const mensajeRespuesta = document.getElementById('mensaje-respuesta');
+  const btnEnviar = document.getElementById('btn-enviar');
 
-    /* --- 2. CONTROL DE ENVÍO DE FORMULARIO CON WEB3FORMS (AJAX) --- */
-    const formContacto = document.getElementById('form-contacto');
-    const mensajeRespuesta = document.getElementById('mensaje-respuesta');
-    const btnEnviar = document.getElementById('btn-enviar');
+  if (formContacto) {
+      formContacto.addEventListener('submit', function(e) {
+          e.preventDefault();
+          
+          // Estado visual de carga en el botón
+          const textoOriginal = btnEnviar.value;
+          btnEnviar.value = 'Enviando...';
+          btnEnviar.disabled = true;
 
-    if (formContacto) {
-        formContacto.addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            // Estado visual de carga en el botón
-            const textoOriginal = btnEnviar.value;
-            btnEnviar.value = 'Enviando...';
-            btnEnviar.disabled = true;
+          const formData = new FormData(formContacto);
+          const object = Object.fromEntries(formData);
+          const json = JSON.stringify(object);
 
-            const formData = new FormData(formContacto);
-            const object = Object.fromEntries(formData);
-            const json = JSON.stringify(object);
+          fetch('https://api.web3forms.com/submit', {
+              method: 'POST',
+              headers: {
+                  'Content-Type': 'application/json',
+                  'Accept': 'application/json'
+              },
+              body: json
+          })
+          .then(async (response) => {
+              const res = await response.json();
+              if (response.status === 200) {
+                  mensajeRespuesta.style.display = "block";
+                  mensajeRespuesta.style.color = "#27c93f"; // Verde Apple
+                  mensajeRespuesta.innerHTML = "¡Gracias! Tu mensaje se ha enviado con éxito.";
+                  formContacto.reset();
+              } else {
+                  mensajeRespuesta.style.display = "block";
+                  mensajeRespuesta.style.color = "#ff5f56"; // Rojo
+                  mensajeRespuesta.innerHTML = res.message || "Hubo un error al enviar. Inténtalo de nuevo.";
+              }
+          })
+          .catch(() => {
+              mensajeRespuesta.style.display = "block";
+              mensajeRespuesta.style.color = "#ff5f56";
+              mensajeRespuesta.innerHTML = "Error de conexión. Por favor verifica tu red.";
+          })
+          .finally(() => {
+              // Restaurar botón y ocultar mensaje a los 5 segundos
+              btnEnviar.value = textoOriginal;
+              btnEnviar.disabled = false;
+              setTimeout(() => {
+                  if (mensajeRespuesta) {
+                      mensajeRespuesta.style.display = "none";
+                  }
+              }, 5000);
+          });
+      });
+  }
+})();
 
-            fetch('https://api.web3forms.com/submit', {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                    'Accept': 'application/json'
-                },
-                body: json
-            })
-            .then(async (response) => {
-                const res = await response.json();
-                if (response.status === 200) {
-                    mensajeRespuesta.style.display = "block";
-                    mensajeRespuesta.style.color = "#27c93f"; // Verde Apple
-                    mensajeRespuesta.innerHTML = "¡Gracias! Tu mensaje se ha enviado con éxito.";
-                    formContacto.reset();
-                } else {
-                    mensajeRespuesta.style.display = "block";
-                    mensajeRespuesta.style.color = "#ff5f56"; // Rojo
-                    mensajeRespuesta.innerHTML = res.message || "Hubo un error al enviar. Inténtalo de nuevo.";
-                }
-            })
-            .catch(() => {
-                mensajeRespuesta.style.display = "block";
-                mensajeRespuesta.style.color = "#ff5f56";
-                mensajeRespuesta.innerHTML = "Error de conexión. Por favor verifica tu red.";
-            })
-            .finally(() => {
-                // Restaurar botón y ocultar mensaje a los 5 segundos
-                btnEnviar.value = textoOriginal;
-                btnEnviar.disabled = false;
-                setTimeout(() => {
-                    if (mensajeRespuesta) {
-                        mensajeRespuesta.style.display = "none";
-                    }
-                }, 5000);
-            });
-        });
-    }
+/* --- 2. Modo oscuro (se guarda en localStorage con la llave byResa_theme) --- */
+(() => {
+  const boton = document.getElementById('btn-dark-mode');
+  try { if (localStorage.getItem('byResa_theme') === 'dark') document.body.classList.add('dark-mode'); } catch (e) { /* sin almacenamiento */ }
+  if (boton) boton.addEventListener('click', () => {
+    const oscuro = document.body.classList.toggle('dark-mode');
+    try { localStorage.setItem('byResa_theme', oscuro ? 'dark' : 'light'); } catch (e) { /* sin almacenamiento */ }
+  });
+})();
 
-    /* --- 3. EFECTO TYPEWRITER (TYPING TEXT) EN EL HERO --- */
-    const elementoTexto = document.getElementById('texto-tipeado');
-    if (elementoTexto) {
-        const frases = [
-            "marketer & content creator",
-            "audiovisual producer",
-            "digital strategist"
-        ];
-
-        let indiceFrase = 0;
-        let indiceCaracter = 0;
-        let estaBorrando = false;
-        const velocidadEscribir = 90;  // Velocidad por letra (ms)
-        const velocidadBorrar = 40;     // Velocidad al borrar
-        const pausaEspera = 2000;        // Tiempo que se queda la frase escrita (ms)
-
-        function tipear() {
-            const fraseActual = frases[indiceFrase];
-
-            if (estaBorrando) {
-                elementoTexto.textContent = fraseActual.substring(0, indiceCaracter - 1);
-                indiceCaracter--;
-            } else {
-                elementoTexto.textContent = fraseActual.substring(0, indiceCaracter + 1);
-                indiceCaracter++;
-            }
-
-            let tiempoDelay = estaBorrando ? velocidadBorrar : velocidadEscribir;
-
-            if (!estaBorrando && indiceCaracter === fraseActual.length) {
-                tiempoDelay = pausaEspera; 
-                estaBorrando = true;
-            } else if (estaBorrando && indiceCaracter === 0) {
-                estaBorrando = false;
-                indiceFrase = (indiceFrase + 1) % frases.length; 
-                tiempoDelay = 400; 
-            }
-
-            setTimeout(tipear, tiempoDelay);
-        }
-
-        tipear();
-    }
-
-    /* ==========================================================================
-   4. LÓGICA DE MODO OSCURO (DARK MODE) GLOBAL
-   ========================================================================== */
-function inicializarModoOscuro() {
-    const btnDarkMode = document.getElementById('btn-dark-mode');
-    
-    // Buscamos los íconos tanto por ID como por clase para evitar discrepancias
-    const sol = document.getElementById('svg-sol') || document.querySelector('.icono-sol');
-    const luna = document.getElementById('svg-luna') || document.querySelector('.icono-luna');
-
-    function actualizarIconos(esOscuro) {
-        if (sol) sol.style.display = esOscuro ? 'block' : 'none';
-        if (luna) luna.style.display = esOscuro ? 'none' : 'block';
-    }
-
-    // 1. Restaurar preferencia guardada en localStorage
-    if (localStorage.getItem('byResa_theme') === 'dark') {
-        document.body.classList.add('dark-mode');
-        actualizarIconos(true);
-    } else {
-        actualizarIconos(false);
-    }
-
-    // 2. Escuchar el clic en el botón flotante
-    if (btnDarkMode) {
-        btnDarkMode.addEventListener('click', (e) => {
-            e.preventDefault();
-            const esOscuro = document.body.classList.toggle('dark-mode');
-            localStorage.setItem('byResa_theme', esOscuro ? 'dark' : 'light');
-            actualizarIconos(esOscuro);
-        });
-    }
-}
-
-// Asegurar ejecución una vez que el DOM esté completamente cargado
-if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', inicializarModoOscuro);
-} else {
-    inicializarModoOscuro();
-}
-});
-
-/* ==========================================================================
-   5. V2 — DISEÑO OFICIAL: animaciones, escritorio byResa. OS y menú flotante
-   Cada bloque revisa que su elemento exista, así funciona en las tres páginas.
-   ========================================================================== */
+/* --- 2b. Menú, entradas al hacer scroll, contadores y reloj --- */
 (() => {
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
   const reducido = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const fino = matchMedia('(hover: hover) and (pointer: fine)').matches;
-
-  /* El modo oscuro lo controla inicializarModoOscuro() (botón #btn-dark-mode). */
-
-  /* Preloader */
-  const pre = $('.preloader'), conteo = $('.preloader__conteo');
-  if (pre) {
-  const dur = reducido ? 0 : 1400, t0 = performance.now();
-  const tick = (t) => {
-    const p = Math.min(1, (t - t0) / (dur || 1));
-    conteo.textContent = String(Math.round(p * 100)).padStart(3, '0');
-    if (p < 1) requestAnimationFrame(tick);
-    else { pre.classList.add('listo'); document.body.classList.add('cargado'); setTimeout(() => pre.remove(), 1200); }
-  };
-  requestAnimationFrame(tick);
-  } else {
-    /* Páginas sin pantalla de carga: activa la entrada del titular */
-    requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.add('cargado')));
-  }
+  requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.add('cargado')));
 
   /* Nav: se esconde al bajar, aparece al subir */
   let ultimo = 0;
@@ -209,177 +106,16 @@ if (document.readyState === 'loading') {
   }), { threshold: .6 });
   $$('[data-contar]').forEach(el => ioNum.observe(el));
 
-  /* Hero: inclinación 3D y chips con parallax */
-  const escena = $('#escena'), pila = $('#pila'), chips = $$('.chip');
-  if (escena && fino && !reducido) {
-    escena.closest('.hero').addEventListener('pointermove', (e) => {
-      const r = escena.getBoundingClientRect();
-      const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
-      pila.style.setProperty('--ry', (x * 22 - 6) + 'deg');
-      pila.style.setProperty('--rx', (-y * 16 + 6) + 'deg');
-      chips.forEach(c => { const d = +c.dataset.profundidad;
-        c.style.setProperty('--mx', (x * d) + 'px'); c.style.setProperty('--my', (y * d) + 'px'); });
-    });
-  }
-
-  /* Manifiesto: palabra por palabra según scroll */
-  const frase = $('#frase');
-  if (frase) {
-  frase.innerHTML = frase.textContent.trim().split(/\s+/).map(w => `<span class="palabra">${w}</span>`).join(' ');
-  const palabras = $$('.palabra', frase), retrato = $('#retrato-img');
-  const alScroll = () => {
-    const r = frase.getBoundingClientRect(), vh = innerHeight;
-    const p = Math.min(1, Math.max(0, (vh * .85 - r.top) / (vh * .55)));
-    const n = Math.round(p * palabras.length);
-    palabras.forEach((w, i) => w.classList.toggle('on', i < n));
-    const rr = retrato.getBoundingClientRect();
-    retrato.style.setProperty('--parallax', ((rr.top / vh) * -40) + 'px');
-  };
-  if (!reducido) { addEventListener('scroll', alScroll, { passive: true }); alScroll(); }
-  }
-
-  /* Servicios: brillo que sigue al cursor */
-  $$('.servicio').forEach(s => s.addEventListener('pointermove', (e) => {
-    const r = s.getBoundingClientRect();
-    s.style.setProperty('--x', (e.clientX - r.left) + 'px'); s.style.setProperty('--y', (e.clientY - r.top) + 'px');
-  }));
-
-  /* Cursor "Ver" sobre proyectos */
-  const cur = $('#cursor-ver');
-  if (fino && cur) {
-    addEventListener('pointermove', (e) => { cur.style.left = e.clientX + 'px'; cur.style.top = e.clientY + 'px'; }, { passive: true });
-    $$('.proyecto').forEach(p => {
-      p.addEventListener('pointerenter', () => cur.classList.add('activo'));
-      p.addEventListener('pointerleave', () => cur.classList.remove('activo'));
-    });
-  }
-
-  /* ---------- byResa. OS ---------- */
-  const pantalla = $('#pantalla');
-  if (pantalla) {
-  let z = 10;
-  const appActiva = $('#app-activa');
-  const enfocar = (v) => { v.style.zIndex = ++z; appActiva.textContent = v.getAttribute('aria-label'); };
-  const abrir = (id) => {
-    const v = $('#' + id); if (!v) return;
-    if (!v.classList.contains('abierta')) {
-      const abiertas = $$('.ventana.abierta', pantalla).length;
-      const pos = [[36, 44], [62, 50], [48, 56]][abiertas % 3];
-      if (!v.dataset.movida && innerWidth > 640) { v.style.left = pos[0] + '%'; v.style.top = pos[1] + '%'; }
-      v.classList.add('abierta');
-      $(`[data-app="${id}"]`).classList.add('abierta');
-      if (id === 'v-terminal') correrTerminal();
-    }
-    enfocar(v);
-    const btn = $('[data-cerrar]', v); btn && btn.focus({ preventScroll: true });
-  };
-  const cerrar = (v) => {
-    v.classList.remove('abierta');
-    const b = $(`[data-app="${v.id}"]`); b.classList.remove('abierta'); b.focus({ preventScroll: true });
-    appActiva.textContent = 'Escritorio';
-  };
-  $$('.dock__app').forEach(b => b.addEventListener('click', () => abrir(b.dataset.app)));
-  $$('.ventana').forEach(v => {
-    v.addEventListener('pointerdown', () => enfocar(v));
-    $('[data-cerrar]', v).addEventListener('click', (e) => { e.stopPropagation(); cerrar(v); });
-    const barra = $('.ventana__barra', v);
-    barra.addEventListener('pointerdown', (e) => {
-      if (e.target.closest('button') || innerWidth <= 640) return;
-      const r = pantalla.getBoundingClientRect(), vr = v.getBoundingClientRect();
-      const dx = e.clientX - (vr.left + vr.width / 2), dy = e.clientY - (vr.top + vr.height / 2);
-      barra.setPointerCapture(e.pointerId);
-      const mover = (ev) => {
-        const cx = Math.min(r.width - 60, Math.max(60, ev.clientX - r.left - dx));
-        const cy = Math.min(r.height - 40, Math.max(vr.height / 2 + 32, ev.clientY - r.top - dy));
-        v.style.left = cx + 'px'; v.style.top = cy + 'px'; v.style.transition = 'opacity .3s'; v.dataset.movida = 1;
-      };
-      const soltar = () => { barra.removeEventListener('pointermove', mover); v.style.transition = ''; };
-      barra.addEventListener('pointermove', mover);
-      barra.addEventListener('pointerup', soltar, { once: true });
-    });
-  });
-  addEventListener('keydown', (e) => {
-    if (e.key !== 'Escape') return;
-    const abiertas = $$('.ventana.abierta', pantalla).sort((a, b) => (+b.style.zIndex) - (+a.style.zIndex));
-    if (abiertas[0]) cerrar(abiertas[0]);
-  });
-  $('[data-ir-contacto]').addEventListener('click', () => setTimeout(() => $('#nombre')?.focus({ preventScroll: true }), 700));
-
-  /* Notas */
-  const notas = [
-    ['bienvenido', ['Hola, soy Raúl Salgado, estudiante de Marketing en la Universidad de Guadalajara.', 'Mi enfoque fusiona la estrategia logística, administrativa y comercial con una profunda pasión por la mercadotecnia creativa, la creación de contenido y la producción audiovisual.']],
-    ['mi enfoque', ['Me especializo en diagnósticos estratégicos para marcas y comercios.', 'Evalúo desde la reputación digital hasta la experiencia real en el punto de venta, para que lo que una empresa comunica en redes esté alineado con lo que sus clientes viven día a día.']],
-    ['cómo trabajo', ['1. Diagnóstico: identifico áreas de oportunidad en tus procesos comerciales y digitales.', '2. Planeación: planes tácticos mensuales con objetivos medibles.', '3. Contenido: foto, video y campañas creativas para conectar con tu audiencia.', 'Objetivo: atraer clientes de forma constante.']],
-  ];
-  const pintarNota = (i) => {
-    $('#nota-texto').innerHTML = `<h4>${notas[i][0]}</h4>` + notas[i][1].map(p => `<p>${p}</p>`).join('');
-    $$('.notas__lista button').forEach((b, j) => { b.classList.toggle('activa', i === j); b.setAttribute('aria-selected', i === j); });
-  };
-  $$('.notas__lista button').forEach(b => b.addEventListener('click', () => pintarNota(+b.dataset.nota)));
-  pintarNota(0);
-
-  /* Media kit (datos del media kit actual) */
-  const redes = [
-    { n: 'TikTok', u: '@rauledsalgado', url: 'https://www.tiktok.com/@rauledsalgado', s: [['FOLLOWERS', '133'], ['TOTAL VIEWS', '2.6K'], ['LIKES', '125'], ['COMMENTS', '4']] },
-    { n: 'X', u: '@RESAMOKAS', url: 'https://x.com/RESAMOKAS', s: [['FOLLOWERS', '436'], ['TOTAL TWEETS', '5.6K']] },
-    { n: 'Instagram', u: '@rauledsalgado', url: 'https://www.instagram.com/rauledsalgado/', s: [['FOLLOWERS', '364'], ['PROFILE VISITS', '642'], ['REELS REACH', '4.3K'], ['STORIES REACH', '8K']] },
-    { n: 'YouTube', u: '@RESAMOKAS / @byresa', url: 'https://www.youtube.com/@RESAMOKAS', s: [['SUBSCRIBERS', '966'], ['TOTAL VIEWS', '59.5K']] },
-    { n: 'Twitch', u: '@resamokas', url: 'https://www.twitch.tv/resamokas', s: [['FOLLOWERS', '1,764'], ['WATCH TIME (MIN)', '739.4K'], ['UNIQUE VIEWERS', '13.5K'], ['AVG VIEWERS', '6.9']] },
-  ];
-  const tabs = $('#mk-tabs'), panel = $('#mk-panel');
-  const pintarRed = (i) => {
-    const r = redes[i];
-    panel.innerHTML = `<div class="mk__red"><h4>${r.n} <small style="opacity:.6;font-size:1.3rem">${r.u}</small></h4><a href="${r.url}" target="_blank" rel="noopener noreferrer">Abrir perfil</a></div>
-      <div class="mk__grid">${r.s.map(([k, v]) => `<div class="mk__stat"><small>${k}</small><b>${v}</b></div>`).join('')}</div>`;
-    $$('button', tabs).forEach((b, j) => b.classList.toggle('activa', i === j));
-  };
-  tabs.innerHTML = redes.map((r, i) => `<button type="button" data-i="${i}">${r.n}</button>`).join('');
-  $$('button', tabs).forEach(b => b.addEventListener('click', () => pintarRed(+b.dataset.i)));
-  pintarRed(0);
-
-  /* Terminal de diagnóstico */
-  let corriendo = false;
-  const lineas = [
-    ['azul', '$ byresa diagnostico --marca tu-negocio'],
-    ['', '🔍 DIAGNÓSTICO: ejecutando control...', 'ok', ' OK'],
-    ['', '🏪 Punto de venta vs. redes: analizando alineación...', 'ok', ' OK'],
-    ['', '📈 PLANEACIÓN: estrategia mensual...', 'curso', ' EN CURSO'],
-    ['', '📸 CONTENIDO: producción audiovisual...', 'ok', ' OPTIMIZADA'],
-    ['azul', '→ Siguiente paso: agenda una plática.'],
-  ];
-  const term = $('#terminal');
-  function correrTerminal() {
-    if (corriendo) return; corriendo = true; term.innerHTML = '';
-    let i = 0;
-    const sig = () => {
-      if (i >= lineas.length) { term.insertAdjacentHTML('beforeend', '<div>$ <span class="cursor"></span></div>'); corriendo = false; return; }
-      const [cls, txt, cls2, fin] = lineas[i++];
-      const d = document.createElement('div'); if (cls) d.className = cls; term.appendChild(d);
-      let k = 0;
-      const escribir = () => {
-        d.textContent = txt.slice(0, ++k);
-        if (k < txt.length) setTimeout(escribir, reducido ? 0 : 14);
-        else { if (fin) d.insertAdjacentHTML('beforeend', `<span class="${cls2}">${fin}</span>`); setTimeout(sig, reducido ? 0 : 320); }
-      };
-      escribir();
-    };
-    sig();
-  }
-
-  }
-
   /* Relojes con hora de Guadalajara */
   const hora = () => new Intl.DateTimeFormat('es-MX', { timeZone: 'America/Mexico_City', hour: '2-digit', minute: '2-digit' }).format(new Date());
   const reloj = () => {
-    const a = $('#reloj'), b = $('#reloj-pie');
-    if (a) a.textContent = 'GDL ' + hora();
+    const b = $('#reloj-pie');
     if (b) b.textContent = 'Guadalajara, Jalisco · ' + hora();
   };
-  if ($('#reloj') || $('#reloj-pie')) { reloj(); setInterval(reloj, 15000); }
-
+  if ($('#reloj-pie')) { reloj(); setInterval(reloj, 15000); }
 })();
 
-/* --- 5b. V2: pestañas de redes en el media kit (con teclado) --- */
+/* --- 3. Media kit: pestañas de redes en el media kit (con teclado) --- */
 (() => {
   const lista = document.querySelector('.mk2-tabs');
   if (!lista) return;
@@ -423,28 +159,218 @@ if (document.readyState === 'loading') {
   });
 })();
 
-/* --- 5c. V2: índice del portafolio con imagen que sigue al cursor --- */
+/* --- 4. Secciones del sitio: órbita, hilos, mundos, telón, mazos, tendederos, contacto y visor --- */
 (() => {
-  const vista = document.querySelector('.pf-vista');
-  if (!vista || !matchMedia('(hover: hover) and (pointer: fine)').matches) return;
-  const img = vista.querySelector('img');
-  let x = 0, y = 0, vx = 0, vy = 0, anim = null;
-  const mover = () => {
-    vx += (x - vx) * 0.16; vy += (y - vy) * 0.16;
-    vista.style.left = vx + 'px'; vista.style.top = vy + 'px';
-    anim = requestAnimationFrame(mover);
-  };
-  document.querySelectorAll('.pf-fila').forEach((fila) => {
-    fila.addEventListener('pointerenter', (e) => {
-      const src = fila.dataset.img;
-      vista.classList.toggle('sin-img', !src);
-      if (src) img.src = src;
-      if (!vista.classList.contains('activa')) { vx = x = e.clientX; vy = y = e.clientY; }
-      vista.classList.add('activa');
-      if (!anim) anim = requestAnimationFrame(mover);
+  /* Mensaje que viene del chat del portafolio: se escribe en el formulario de contacto */
+  /* ?para=marketing o ?para=contenido preselecciona lo que busca la persona */
+  const PARA = { marketing: 'Un mercadólogo', contenido: 'Contenido o UGC' };
+  const busco = document.getElementById('busco');
+  if (busco) {
+    const para = PARA[new URLSearchParams(location.search).get('para')];
+    if (para) busco.value = para;
+  }
+
+  const pf = document.querySelector('.pf');
+  if (!pf) return;
+  const $ = (s, c = pf) => c.querySelector(s);
+  const $$ = (s, c = pf) => [...c.querySelectorAll(s)];
+  const reducido = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fino = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const lim = (n) => Math.min(1, Math.max(0, n));
+
+  /* Órbita: las portadas giran alrededor de la marca, por delante y por detrás */
+  const orb = $('[data-orbita]'), intro = $('.pf-intro'), piezas = orb ? $$('img', orb) : [], pausa = $('[data-pausa]');
+  let ang = 0, vel = 0, pausado = reducido, visible = true, previo = 0, entrada = reducido ? 1 : 0, arrastre = null, cuadro = 0;
+  if (orb) {
+  const pintar = () => {
+    const W = orb.clientWidth, H = orb.clientHeight, rx = Math.max(W * .46, 210), ry = H * (W < 700 ? .3 : .27);
+    const k = 1 - Math.pow(1 - entrada, 3);
+    piezas.forEach((p, i) => {
+      const a = ang + i / piezas.length * Math.PI * 2, x = Math.sin(a), z = Math.cos(a);
+      const s = (.62 + (z + 1) * .24) * (.3 + .7 * k), y = z * ry + ((i % 3) - 1) * H * .045;
+      p.style.transform = `translate(-50%,-50%) translate3d(${x * rx * k}px,${y * k}px,0) rotateY(${x * -38}deg) rotate(${((i % 4) - 1.5) * 4}deg) scale(${s})`;
+      p.style.zIndex = z > 0 ? 3 : 1;
+      p.style.opacity = k * (z > 0 ? 1 : .6 + .4 * (z + 1));
     });
-    fila.addEventListener('pointerleave', () => vista.classList.remove('activa'));
+  };
+  const girar = (t) => {
+    const dt = Math.min(50, t - (previo || t)); previo = t;
+    if (t > 900) entrada = lim(entrada + dt / 1300);
+    if (!arrastre) { ang += (pausado ? 0 : dt * .00022) + vel; vel *= .94; }
+    pintar();
+    cuadro = visible ? requestAnimationFrame(girar) : 0;
+  };
+  if (reducido) { pintar(); addEventListener('resize', pintar); }
+  else {
+    cuadro = requestAnimationFrame(girar);
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible && !cuadro) { previo = 0; cuadro = requestAnimationFrame(girar); } }).observe(intro);
+    intro.addEventListener('pointerdown', (e) => { if (!e.target.closest('a,button')) { arrastre = e.clientX; vel = 0; } });
+    addEventListener('pointermove', (e) => { if (arrastre === null) return; const d = (e.clientX - arrastre) * .0022; ang += d; vel = d * .6; arrastre = e.clientX; }, { passive: true });
+    ['pointerup', 'pointercancel'].forEach(n => addEventListener(n, () => { arrastre = null; }));
+  }
+  pausa.addEventListener('click', () => {
+    pausado = !pausado; vel = 0;
+    pausa.setAttribute('aria-pressed', pausado);
+    pausa.setAttribute('aria-label', pausado ? 'Reanudar animación' : 'Pausar animación');
   });
-  addEventListener('pointermove', (e) => { x = e.clientX; y = e.clientY; }, { passive: true });
-  document.querySelector('.pf-indice')?.addEventListener('pointerleave', () => { cancelAnimationFrame(anim); anim = null; });
+  }
+
+  /* Efectos ligados al scroll */
+  const hilos = $$('[data-hilo]').map(svg => {
+    const path = $('path', svg), largo = path.getTotalLength();
+    path.style.strokeDasharray = largo;
+    return { svg, path, punto: $('circle', svg), largo };
+  });
+  const telon = $('[data-telon]'), frase = $('[data-frase]'), rutas = $$('[data-ruta]').map(r => ({ r, pasos: $$('li', r) }));
+  if (frase) frase.innerHTML = frase.textContent.trim().split(/\s+/).map(w => `<span>${w}</span>`).join(' ');
+  const palabras = frase ? $$('span', frase) : [];
+  const alScroll = () => {
+    const vh = innerHeight;
+    const avance = (el, a, b) => reducido ? 1 : lim((vh * a - el.getBoundingClientRect().top) / (vh * (a - b)));
+    hilos.forEach(h => {
+      const p = avance(h.svg, 1, .3) * h.largo, q = h.path.getPointAtLength(p);
+      h.path.style.strokeDashoffset = h.largo - p;
+      h.punto.setAttribute('cx', q.x); h.punto.setAttribute('cy', q.y);
+    });
+    if (telon) telon.style.setProperty('--telon', 1 - avance(telon, .7, .15) * .96);
+    const n = frase && avance(frase, .8, .2) * palabras.length;
+    palabras.forEach((w, i) => w.classList.toggle('on', i < n));
+    rutas.forEach(({ r, pasos }) => {
+      const p = avance(r, .8, .3);
+      r.style.setProperty('--avance', p);
+      pasos.forEach((li, i) => li.classList.toggle('on', p >= i / (pasos.length - 1) - .02));
+    });
+  };
+  let pedido = false;
+  const pedir = () => { if (!pedido) { pedido = true; requestAnimationFrame(() => { pedido = false; alScroll(); }); } };
+  addEventListener('scroll', pedir, { passive: true }); addEventListener('resize', pedir); alScroll();
+
+  const tendederos = [];
+  let mundosListos = () => tendederos.forEach(f => f());
+  if ($('[data-mundo]')) {
+  /* Dos mundos: #marketing y #contenido. Solo se ve uno a la vez y cada uno tiene su enlace. */
+  const mundos = $$('[data-mundo]'), cambio = $('[data-cambio]');
+  const ver = (nombre, animar) => {
+    mundos.forEach(m => {
+      const era = m.hidden; m.hidden = m.dataset.mundo !== nombre;
+      m.classList.toggle('entra', !!animar && era && !m.hidden);
+    });
+    document.querySelectorAll('.pf-cambio a, .nav__links [data-ir]').forEach(a => a.setAttribute('aria-current', a.dataset.ir === nombre));
+    tendederos.forEach(f => f()); pedir();
+  };
+  const ir = (nombre) => {
+    ver(nombre, true);
+    history.pushState(null, '', '#' + nombre);
+    const m = mundos.find(x => x.dataset.mundo === nombre);
+    m.scrollIntoView({ behavior: 'instant' });
+    const t = $('.pf-titular', m); t.tabIndex = -1; t.focus({ preventScroll: true });
+  };
+  document.querySelectorAll('[data-ir]').forEach(a => a.addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault(); ir(a.dataset.ir);
+  }));
+  const porEnlace = () => {
+    const el = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (!el) return;
+    const m = el.closest('[data-mundo]');
+    if (m) ver(m.dataset.mundo);
+    el.scrollIntoView({ behavior: 'instant' });
+  };
+  addEventListener('popstate', porEnlace);
+  const dentro = new Set();
+  const ioCambio = new IntersectionObserver((es) => {
+    es.forEach(e => e.isIntersecting ? dentro.add(e.target) : dentro.delete(e.target));
+    cambio.classList.toggle('visible', dentro.size > 0);
+  }, { rootMargin: '-45% 0px -45% 0px' });
+  mundos.forEach(m => ioCambio.observe(m));
+  mundosListos = () => { ver('marketing'); porEnlace(); };
+  }
+
+  /* Mazos: la carta de arriba pasa al fondo */
+  $$('[data-mazo]').forEach(m => {
+    let cartas = $$('.pf-carta', m), n = 0, ocupado = false;
+    const total = cartas.length, btn = $('.pf-mazo__btn', m), num = $('span', btn);
+    const ordenar = () => cartas.forEach((c, i) => { c.style.setProperty('--i', i); c.tabIndex = i ? -1 : 0; c.setAttribute('aria-hidden', i > 0); });
+    ordenar();
+    btn.addEventListener('click', () => {
+      if (ocupado) return; ocupado = true;
+      const c = cartas[0]; c.classList.add('sale');
+      setTimeout(() => {
+        cartas = [...cartas.slice(1), c]; ordenar(); c.classList.remove('sale');
+        n = (n + 1) % total; num.textContent = `${n + 1}/${total}`; ocupado = false;
+      }, reducido ? 0 : 320);
+    });
+  });
+
+  /* Tendedero de servicios: cable, arrastre y balanceo */
+  $$('[data-tendedero]').forEach(ten => {
+  const cable = $('path', ten), col = $$('.pf-colgante', ten);
+  const tender = () => {
+    const y = 64, xs = col.map(c => c.offsetLeft + c.offsetWidth / 2), fin = $('.pf-tendedero__pista', ten).offsetWidth;
+    const pts = [-40, ...xs, fin + 40];
+    cable.setAttribute('d', pts.slice(1).reduce((d, x, i) => `${d} Q${(pts[i] + x) / 2} ${y + 46} ${x} ${y}`, `M${pts[0]} ${y - 30}`));
+  };
+  tendederos.push(tender); addEventListener('resize', tender);
+  if (!reducido) {
+    let g = 0, vg = 0, sx = ten.scrollLeft, sy = scrollY, activo = 0;
+    const mecer = () => {
+      const dx = ten.scrollLeft - sx, dy = scrollY - sy; sx = ten.scrollLeft; sy = scrollY;
+      vg += Math.max(-1.2, Math.min(1.2, dx * .03 + dy * .008)) - g * .03; vg *= .95; g += vg;
+      col.forEach((c, i) => c.style.setProperty('--giro', (Math.max(-9, Math.min(9, g)) * (i % 2 ? .8 : 1) + (i % 2 ? 1.5 : -1.5)) + 'deg'));
+      activo = requestAnimationFrame(mecer);
+    };
+    new IntersectionObserver(([e]) => { cancelAnimationFrame(activo); if (e.isIntersecting) { sy = scrollY; vg += 1; mecer(); } }).observe(ten);
+  }
+  let toma = null;
+  ten.addEventListener('pointerdown', (e) => { if (e.pointerType === 'mouse') { toma = { x: e.clientX, s: ten.scrollLeft }; ten.classList.add('arrastra'); } });
+  addEventListener('pointermove', (e) => { if (toma) ten.scrollLeft = toma.s - (e.clientX - toma.x); }, { passive: true });
+  addEventListener('pointerup', () => { toma = null; ten.classList.remove('arrastra'); });
+  });
+
+  mundosListos();
+
+  /* Contacto: los botones del chat y los enlaces data-para preparan el formulario */
+  const hilo = $('[data-chat]'), mensaje = document.getElementById('mensaje');
+  if (hilo) {
+    const globo = (txt, yo) => { const p = document.createElement('p'); p.className = 'pf-globo' + (yo ? ' pf-globo--yo' : ''); p.textContent = txt; hilo.append(p); };
+    let previo = '';
+    $$('[data-op]').forEach(b => b.addEventListener('click', () => {
+      $$('.pf-globo:not(:first-child)', hilo).forEach(p => p.remove());
+      globo(b.dataset.op, true); globo('Va. Ya lo puse en el formulario, agrega los detalles que quieras.');
+      busco.value = b.dataset.busco;
+      if (!mensaje.value.trim() || mensaje.value === previo) { previo = b.dataset.op + ' '; mensaje.value = previo; }
+    }));
+    $$('[data-para]').forEach(a => a.addEventListener('click', () => { busco.value = PARA[a.dataset.para]; }));
+  }
+
+  /* Visor de video */
+  const modal = $('[data-modal]'), caja = modal && $('.pf-modal__caja', modal), enlace = modal && $('a', modal);
+  if (modal) {
+  $$('[data-video]').forEach(a => a.addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || !modal.showModal) return;
+    e.preventDefault();
+    const { video, red, titulo } = a.dataset, tiktok = red === 'TikTok';
+    modal.classList.toggle('es-vertical', red !== 'YouTube');
+    $('b', modal).textContent = titulo;
+    enlace.href = a.href; enlace.textContent = tiktok ? 'Abrir en TikTok' : 'Abrir en YouTube';
+    const f = document.createElement('iframe');
+    f.src = tiktok ? `https://www.tiktok.com/player/v1/${video}?autoplay=1` : `https://www.youtube-nocookie.com/embed/${video}?autoplay=1&rel=0`;
+    f.title = titulo; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    caja.replaceChildren(f); modal.showModal();
+  }));
+  $('button', modal).addEventListener('click', () => modal.close());
+  modal.addEventListener('click', (e) => { if (e.target === modal) modal.close(); });
+  modal.addEventListener('close', () => caja.replaceChildren());
+  }
+
+  /* Etiqueta que acompaña al cursor */
+  const cursor = $('.pf-cursor');
+  if (fino && cursor) {
+    addEventListener('pointermove', (e) => { cursor.style.transform = `translate(${e.clientX}px,${e.clientY}px)`; }, { passive: true });
+    $$('[data-video], [data-cursor]').forEach(a => {
+      a.addEventListener('pointerenter', () => { cursor.firstElementChild.textContent = a.dataset.cursor || 'Ver video'; cursor.classList.add('activo'); });
+      a.addEventListener('pointerleave', () => cursor.classList.remove('activo'));
+    });
+  }
 })();

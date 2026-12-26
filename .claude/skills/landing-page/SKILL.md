@@ -26,7 +26,7 @@ Una sola columna narrativa, un CTA principal repetido:
 7. **CTA final + formulario** Web3Forms (copia el formulario de `index.html` con el mismo `access_key`, cambia el `subject` oculto para identificar la landing).
 
 ## 3. Reglas técnicas
-- Copia `<head>`, header/nav, footer y botón de modo oscuro de `portafolio.html` para que sea idéntico al resto del sitio.
+- Copia `<head>`, header/nav, footer y botón de modo oscuro de `mediakit.html` para que sea idéntico al resto del sitio.
 - Metadatos propios: `<title>`, `<meta name="description">` (≤155 caracteres), `og:title`, `og:description`, `og:url` y `og:image` apuntando a `https://resanews.github.io/byresa/...`.
 - Estilos en `css/style.css` con prefijo de clase propio de la landing (`.lp-...`) y su versión `body.dark-mode`.
 - Decide con Raúl si la landing va en el `nav` o solo se comparte por link (campañas suelen ir fuera del nav).
