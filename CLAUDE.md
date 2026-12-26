@@ -69,6 +69,7 @@ Que contraten a Raúl de una de dos formas: **como mercadólogo** (`portafolio.h
   - **Formulario:** está solo en `index.html`. Desde otras páginas, `index.html?para=marketing#contacto` o `?para=contenido#contacto` preselecciona el campo "Busco".
   - **Agregar un video:** copia un `<a data-video>` y cambia `href`, `data-video` (ID), `data-red` (`YouTube`, `Shorts` o `TikTok`), `data-titulo` y la portada.
   - **Material de MUDAC:** nunca publiques fotos donde se identifique a niñas, niños o jóvenes, ni datos bancarios o de donantes.
+  - **Resultados de MUDAC:** las cifras de Facebook (`pf-logros` en `portafolio.html`) son de Meta, del 1 de enero al 25 de diciembre de 2026. Cámbialas siempre con su fecha.
   - **Portadas:** no subas portadas con fotos de otros artistas; usa la carta tipográfica (`<em>Reacción.</em>`).
   - **Cifras:** los seguidores aparecen en `index.html`, `portafolio.html` (comunidad y RESITA) y `mediakit.html`. Actualízalos juntos, con su fecha.
 - **Tarjetas:** estilo Bento, `border-radius: 2rem`, sombras suaves, elevación al hover (`transform: translateY(-10px)`).

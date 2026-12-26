@@ -511,3 +511,20 @@ html.llegando.llego::before { animation: paso-encoge .75s cubic-bezier(.7,0,.2,1
 @keyframes paso-encoge { from { clip-path: circle(var(--pr, 150vmax) at var(--px, 50%) var(--py, 50%)); } to { clip-path: circle(0 at var(--px, 50%) var(--py, 50%)); } }
 @keyframes paso-seguro { to { visibility: hidden; } }
 @media (prefers-reduced-motion: reduce) { html.saliendo::before { animation: none; } html.llegando.llego::before { animation-duration: .01ms; } }
+
+/* MUDAC: redes y resultados */
+.v2 .pf-social { display: grid; grid-template-columns: 1fr 1.7fr; gap: clamp(3rem, 6vw, 8rem); align-items: center; margin-top: clamp(4rem, 6vw, 8rem); }
+.v2 .pf .pf-social h3, .v2 .pf .pf-logros h3 { font-size: clamp(2.6rem, 3.4vw, 4.4rem); line-height: 1.05; letter-spacing: -.04em; margin: 0 0 1.6rem; color: var(--primario); text-wrap: balance; }
+.v2 .pf-social__txt p { margin: 0 0 2.8rem; color: var(--tinta-2); }
+.v2 .pf-perfil { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1.4rem; padding: 1.4rem 0; border-top: 1px solid var(--linea, rgba(117,117,117,.35)); transition: padding .4s var(--ease); } .v2 .pf-perfil:last-child { border-bottom: 1px solid var(--linea, rgba(117,117,117,.35)); } .v2 .pf-perfil:hover { padding-left: .8rem; }
+.v2 .pf-perfil img { width: 4.6rem; height: 4.6rem; object-fit: contain; border-radius: 50%; background: #fff; } .v2 .pf-perfil b { display: block; font-size: 1.8rem; letter-spacing: -.01em; } .v2 .pf-perfil small { font-size: 1.4rem; color: var(--tinta-2); } .v2 .pf-perfil svg { width: 2rem; height: 2rem; }
+.v2 .pf .pf-posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin: 0; padding: 0; list-style: none; }
+.v2 .pf-posts img { display: block; width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; border-radius: 1.4rem; transition: transform .6s var(--ease); } .v2 .pf-posts li:hover img { transform: translateY(-.8rem); }
+.v2 .pf-logros { margin: clamp(6rem, 8vw, 10rem) 0 0; }
+.v2 .pf-logros dl { display: grid; grid-template-columns: 1.7fr 1fr 1fr 1fr; gap: 2.4rem clamp(2.4rem, 3vw, 4rem); align-items: end; margin: 2.4rem 0 2rem; padding: 2.8rem 0; border-block: 2px solid var(--primario); }
+.v2 .pf-logros dl div { display: flex; flex-direction: column-reverse; justify-content: flex-start; gap: .8rem; height: 100%; } .v2 .pf-logros dt { font-size: 1.5rem; line-height: 1.35; color: var(--tinta-2); min-height: 4.1em; }
+.v2 .pf-logros dd { margin: 0; font-size: clamp(2.6rem, 2.8vw, 3.8rem); font-weight: 700; letter-spacing: -.04em; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; } .v2 .pf-logros .es-mayor dd { font-size: clamp(5rem, 6.6vw, 9rem); }
+.v2 .pf-logros dd small { display: block; margin-top: .8rem; font-size: 1.6rem; letter-spacing: 0; color: #0A6FDB; } .dark-mode .v2 .pf-logros dd small, .v2.dark-mode .pf-logros dd small { color: #5AB0FF; }
+.v2 .pf-logros .pf-nota { margin: 0; font-size: 1.35rem; color: var(--tinta-2); max-width: 70ch; }
+@media (max-width: 1000px) { .v2 .pf-social { grid-template-columns: 1fr; } .v2 .pf-logros dl { grid-template-columns: 1fr 1fr 1fr; } .v2 .pf-logros .es-mayor { grid-column: 1 / -1; } .v2 .pf-logros .es-mayor dt { min-height: 0; } }
+@media (max-width: 700px) { .v2 .pf .pf-posts { grid-template-columns: 1fr 1fr; } .v2 .pf-logros dl { grid-template-columns: 1fr; } .v2 .pf-logros dt { min-height: 0; } }
