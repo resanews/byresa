@@ -494,3 +494,6 @@ div.v2 { background: transparent; overflow: visible; }
 .v2 .pf .pf-puertas--pag { padding-top: clamp(14rem, 14vw, 20rem); } .v2 .pf .pf-puertas--pag .pf-titular { margin: 0; color: #fff; font-weight: 700; font-size: clamp(5.4rem, 14.5vw, 23rem); } .v2 .pf-puertas__p { font-size: clamp(1.8rem, 2vw, 2.6rem); color: var(--tinta-2); margin: 2rem 0 4.8rem; }
 .v2 .pf-caso-cab .btn { margin-top: 2.4rem; } .v2 a.pf-otro { display: block; } .v2 a.pf-otro img { transition: transform .7s var(--ease), box-shadow .7s; } .v2 a.pf-otro:hover img { transform: translateY(-8px); box-shadow: var(--sombra-alta); }
 .v2 .pf .pf-resumen h2 { font-size: clamp(3.6rem, 5vw, 6.6rem); } .v2 .pf-numeros h2 { font-variant-numeric: tabular-nums; } .v2 .pf-numeros p { max-width: 54ch; }
+
+/* Intro: en pantallas medianas el lugar chocaba con los botones */
+@media (max-width: 1000px) { .v2 .pf-intro__lugar { display: none; } }
