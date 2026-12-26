@@ -5,7 +5,7 @@ Guía para Claude al trabajar en este repositorio. Léela antes de cualquier cam
 ## 1. Qué es este proyecto
 
 - **Marca:** byResa. (con punto final; así se escribe siempre en títulos y textos).
-- **Qué es:** ecosistema web personal de Raúl Salgado: hub principal, portafolio y media kit.
+- **Qué es:** ecosistema web personal de Raúl Salgado: página principal, portafolio y media kit.
 - **Dueño:** Raúl Salgado, estudiante de Marketing en la Universidad de Guadalajara (CUCEA), Guadalajara, Jalisco.
 - **Enfoque de marca:** fusión de estrategia comercial, logística y administrativa (Diagnóstico 360°) con mercadotecnia creativa, diseño de empaque y producción audiovisual.
 - **Tono:** profesional, estratégico, moderno, directo y minimalista. Textos en español de México.
@@ -32,9 +32,9 @@ Guía para Claude al trabajar en este repositorio. Léela antes de cualquier cam
 /
 ├── CLAUDE.md
 ├── README.md
-├── index.html          # Hub: hero, sobre mí, herramientas, proyectos, servicios, testimonios, contacto, redes
-├── portafolio.html     # Portafolio
-├── mediakit.html       # Media kit
+├── index.html          # PRINCIPAL: intro, sobre mí, resumen de los dos servicios, preguntas y contacto. Lleva a todo
+├── portafolio.html     # Trabajo completo en dos mundos: #marketing (casos) y #contenido (UGC y canales)
+├── mediakit.html       # Media kit para marcas: qué contratar y métricas
 ├── css/
 │   ├── normalize.css   # No editar
 │   └── style.css       # TODOS los estilos van aquí
@@ -42,18 +42,19 @@ Guía para Claude al trabajar en este repositorio. Léela antes de cualquier cam
 │   └── main.js         # TODO el JavaScript va aquí
 └── images/             # En MINÚSCULA (nunca "Images/")
     ├── favicon.png
-    ├── hero.jpg
-    ├── webfondo.jpg
-    ├── logo.png
-    └── raul-perfil.jpg
+    ├── compartir.jpg   # Vista previa al compartir el enlace (1200 x 630)
+    └── portafolio/     # Portadas de videos, casos y fotos (.webp)
 ```
+
+### Objetivo del sitio
+Que contraten a Raúl de una de dos formas: **como mercadólogo** (`portafolio.html#marketing`) o **como creador de contenido para campañas y UGC** (`portafolio.html#contenido`). Cada sección debe ayudar a una de las dos y terminar en contacto. No mezcles casos de clientes con contenido propio.
 
 ## 4. Reglas de oro
 
 1. **No dupliques archivos.** Nunca crees `style.css` o `main.js` sueltos en la raíz ni por página. Estilos → `css/style.css`. Scripts → `js/main.js`.
 2. **Rutas relativas y en minúscula:** `css/...`, `js/...`, `images/...`.
 3. **Nombres de imagen nuevos:** minúsculas, sin espacios ni caracteres especiales, con guiones (`proyecto-empaque-01.jpg`). Optimiza el peso (idealmente < 300 KB, usa `loading="lazy"` fuera del hero).
-4. **Cache busting:** las tres páginas usan la misma versión: `css/style.css?v=X` y `js/main.js?v=X` (actual: **v=10.0**). Si cambias `style.css` o `main.js`, sube la versión **en los tres HTML a la vez**.
+4. **Cache busting:** las tres páginas usan la misma versión: `css/style.css?v=X` y `js/main.js?v=X` (actual: **v=11.0**). Si cambias `style.css` o `main.js`, sube la versión **en las tres páginas a la vez**.
 5. **Open Graph:** `og:url` y `og:image` siempre apuntan a `https://resanews.github.io/byresa/...` (el repo `byresabeta` ya no existe).
 6. **Header, nav y footer** se repiten en las tres páginas: si cambias uno, cambia los tres igual.
 7. **Contenido honesto:** testimonios, métricas del media kit, clientes y resultados deben ser reales y aprobados por Raúl. No inventes citas, números ni logos de clientes; si falta un dato, deja un marcador visible (`[PENDIENTE: dato]`) y avísale.
@@ -63,9 +64,15 @@ Guía para Claude al trabajar en este repositorio. Léela antes de cualquier cam
 
 - **Tipografía:** `"Stack Sans Text"` (Google Fonts) con fallback del sistema.
 - **Acentos editoriales (v2):** `"Gloock"` (serif gruesa, sin cursiva), solo para palabras de acento (clase `serif`).
-- **Diseño v2 (desde v=10.0):** `index.html` usa `<body class="v2">`; el menú flotante y el footer de las tres páginas van dentro de un `<div class="v2">`. Todos los estilos v2 están en `style.css` limitados a `.v2`, y su JS en la sección 5 de `main.js` (cada bloque revisa que su elemento exista). Portafolio y media kit conservan sus estilos anteriores en el contenido.
+- **Diseño único (desde v=11.0):** las tres páginas usan `<body class="v2">` y `<main class="pf">`. Clases `pf-` para las secciones, `mk2-` para las métricas del media kit. Las secciones azules usan `pf-noche`, que redefine las variables de color.
+  - **Dos mundos:** `#marketing` y `#contenido` viven en `portafolio.html`; solo se ve uno a la vez. La principal solo los resume y enlaza.
+  - **Formulario:** está solo en `index.html`. Desde otras páginas, `index.html?para=marketing#contacto` o `?para=contenido#contacto` preselecciona el campo "Busco".
+  - **Agregar un video:** copia un `<a data-video>` y cambia `href`, `data-video` (ID), `data-red` (`YouTube`, `Shorts` o `TikTok`), `data-titulo` y la portada.
+  - **Material de MUDAC:** nunca publiques fotos donde se identifique a niñas, niños o jóvenes, ni datos bancarios o de donantes.
+  - **Portadas:** no subas portadas con fotos de otros artistas; usa la carta tipográfica (`<em>Reacción.</em>`).
+  - **Cifras:** los seguidores aparecen en `index.html`, `portafolio.html` (comunidad y RESITA) y `mediakit.html`. Actualízalos juntos, con su fecha.
 - **Tarjetas:** estilo Bento, `border-radius: 2rem`, sombras suaves, elevación al hover (`transform: translateY(-10px)`).
-- Clases existentes a reutilizar antes de crear nuevas: `seccion-separada`, `revelar-scroll`, `revelar-bento`, `tarjeta-proyecto-apple`, `bento-grid-proyectos`, `bento-grid-servicios`, `footer-apple`, `contenedor`.
+- Clases existentes a reutilizar antes de crear nuevas: `contenedor`, `btn`, `btn--solido`, `pf-cab`, `pf-titular`, `pf-ficha`, `pf-cierre`, `pf-canales`, `mk2-formatos`, `revelar`, `serif`, `acento`.
 
 ### Colores (modo claro, `:root`)
 | Variable | Valor | Uso |

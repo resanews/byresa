@@ -1,13 +1,12 @@
 # byResa.
 
-Sitio web personal de **Raúl Salgado**: hub, portafolio y media kit.
-Estrategia comercial (Diagnóstico 360°) + mercadotecnia creativa y producción audiovisual.
+Sitio de **Raúl Salgado**, mercadólogo y creador de contenido en Guadalajara.
 
 🌐 **En vivo:** https://resanews.github.io/byresa/
 
 ## Páginas
-- `index.html`: inicio, sobre mí, proyectos, servicios, contacto y redes
-- `portafolio.html`: portafolio
+- `index.html`: página principal, resumen y contacto
+- `portafolio.html`: casos de marketing y muestras de contenido
 - `mediakit.html`: media kit para marcas
 
 ## Tecnología
