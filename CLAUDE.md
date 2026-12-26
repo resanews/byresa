@@ -54,7 +54,7 @@ Que contraten a Raúl de una de dos formas: **como mercadólogo** (`portafolio.h
 1. **No dupliques archivos.** Nunca crees `style.css` o `main.js` sueltos en la raíz ni por página. Estilos → `css/style.css`. Scripts → `js/main.js`.
 2. **Rutas relativas y en minúscula:** `css/...`, `js/...`, `images/...`.
 3. **Nombres de imagen nuevos:** minúsculas, sin espacios ni caracteres especiales, con guiones (`proyecto-empaque-01.jpg`). Optimiza el peso (idealmente < 300 KB, usa `loading="lazy"` fuera del hero).
-4. **Cache busting:** las tres páginas usan la misma versión: `css/style.css?v=X` y `js/main.js?v=X` (actual: **v=11.1**). Si cambias `style.css` o `main.js`, sube la versión **en las tres páginas a la vez**.
+4. **Cache busting:** las tres páginas usan la misma versión: `css/style.css?v=X` y `js/main.js?v=X` (actual: **v=11.2**). Si cambias `style.css` o `main.js`, sube la versión **en las tres páginas a la vez**.
 5. **Open Graph:** `og:url` y `og:image` siempre apuntan a `https://resanews.github.io/byresa/...` (el repo `byresabeta` ya no existe).
 6. **Header, nav y footer** se repiten en las tres páginas: si cambias uno, cambia los tres igual.
 7. **Contenido honesto:** testimonios, métricas del media kit, clientes y resultados deben ser reales y aprobados por Raúl. No inventes citas, números ni logos de clientes; si falta un dato, deja un marcador visible (`[PENDIENTE: dato]`) y avísale.
@@ -69,6 +69,7 @@ Que contraten a Raúl de una de dos formas: **como mercadólogo** (`portafolio.h
   - **Formulario:** está solo en `index.html`. Desde otras páginas, `index.html?para=marketing#contacto` o `?para=contenido#contacto` preselecciona el campo "Busco".
   - **Agregar un video:** copia un `<a data-video>` y cambia `href`, `data-video` (ID), `data-red` (`YouTube`, `Shorts` o `TikTok`), `data-titulo` y la portada.
   - **Material de MUDAC:** nunca publiques fotos donde se identifique a niñas, niños o jóvenes, ni datos bancarios o de donantes.
+  - **Resultados de MUDAC:** las cifras de Facebook (`pf-logros` en `portafolio.html`) son de Meta, del 1 de enero al 25 de diciembre de 2026. Cámbialas siempre con su fecha.
   - **Portadas:** no subas portadas con fotos de otros artistas; usa la carta tipográfica (`<em>Reacción.</em>`).
   - **Cifras:** los seguidores aparecen en `index.html`, `portafolio.html` (comunidad y RESITA) y `mediakit.html`. Actualízalos juntos, con su fecha.
 - **Tarjetas:** estilo Bento, `border-radius: 2rem`, sombras suaves, elevación al hover (`transform: translateY(-10px)`).
